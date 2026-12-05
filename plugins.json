@@ -1,6 +1,72 @@
 {
-  "datetime": 1754919850851,
+  "datetime": 1796025110738,
   "packages": [
+    {
+      "title": "DualTran Translate",
+      "description": "Translate blocks and pages in place, keeping the original above the translation. Google works without a key; any OpenAI-compatible endpoint works with your own key.",
+      "author": "seigwen",
+      "repo": "seigwen/dualtran-logseq",
+      "icon": "icon.png",
+      "id": "dualtran",
+      "addedAt": 1793237595000
+    },
+    {
+      "title": "Orbitals",
+      "description": "Kanban, weekly planner with time box, Tana-style project tables, and calendar for your Logseq tasks — plus Gmail → task capture, Google Calendar overlay, and meeting prep.",
+      "author": "yfhuang7",
+      "repo": "yfhuang7/logseq-orbitals",
+      "icon": "icon.jpg",
+      "sponsors": [
+        "https://buymeacoffee.com/yufenasyourfriend"
+      ],
+      "id": "logseq-orbitals",
+      "addedAt": 1783555105000
+    },
+    {
+      "title": "Property Rotator",
+      "description": "Rotate Logseq block properties through configurable term lists with GTD/PARA profiles, prefix support, and cursor-aware rotation.",
+      "author": "manu4linux",
+      "repo": "ManoPaduri/logseq-kpm-property-rotator",
+      "icon": "icon.svg",
+      "effect": false,
+      "supportsDB": false,
+      "id": "manopaduri-logseq-kpm-property-rotator",
+      "addedAt": 1785126371000
+    },
+    {
+      "title": "Aktar",
+      "description": "Paste or drop files into a block and get links from your own S3, Cloudflare R2 or Backblaze B2 bucket. Location removed from photos, destinations from the Aktar apps.",
+      "author": "Mert Topuz",
+      "repo": "getaktar/logseq",
+      "icon": "./icon.png",
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": false,
+      "web": false,
+      "id": "aktar",
+      "addedAt": 1795803466000
+    },
+    {
+      "title": "Archivist",
+      "description": "D&D 5e toolkit: parchment stat blocks, spells, magic items, inline dice tags, in-place editing, and full SRD compendium.",
+      "author": "Shinoobi",
+      "repo": "archivist-gg/archivist-logseq-plugin",
+      "icon": "icon.png",
+      "theme": false,
+      "effect": true,
+      "id": "archivist-gg",
+      "addedAt": 1776766208000
+    },
+    {
+      "title": "Asyntai AI Chatbot",
+      "description": "Ask your own pages with AI, and read your website chats and leads without leaving Logseq.",
+      "repo": "asyntai/logseq-ai-chatbot",
+      "author": "Asyntai",
+      "icon": "icon.png",
+      "supportsDB": true,
+      "id": "asyntai-ai-chatbot",
+      "addedAt": 1790144833000
+    },
     {
       "title": "Block pin",
       "description": "Add \"Paste as pin\" shortcut for pdf and editor blocks.",
@@ -10,6 +76,16 @@
       "effect": true,
       "id": "block-pin",
       "addedAt": 1724776882000
+    },
+    {
+      "title": "Christian Pure Verses and Prayers",
+      "description": "Slash commands that insert today's Bible verse and prayer, a verse for how you feel, or a short prayer for a meal, Bible study or meeting, each linked to the full article on Christian Pure.",
+      "author": "Christian Pure",
+      "repo": "christianpure/logseq-christianpure",
+      "icon": "./icon.png",
+      "supportsDB": true,
+      "id": "christianpure",
+      "addedAt": 1795421018000
     },
     {
       "title": "Cobra Kai Fira Theme",
@@ -50,15 +126,86 @@
       "addedAt": 1733232465000
     },
     {
+      "title": "D2 Diagrams (WASM)",
+      "description": "Render D2 diagrams in fenced code blocks. Client-side WASM, no server required.",
+      "author": "edjeffreys",
+      "repo": "edjeffreys/logseq-d2",
+      "icon": "./icon.svg",
+      "effect": true,
+      "supportsDB": true,
+      "id": "d2-renderer",
+      "addedAt": 1782252959000
+    },
+    {
       "title": "darwis-mathlive-plugin",
       "name": "darwis-mathlive-plugin",
       "description": "Use Mathlive to input mathematical expressions in Logseq.",
-      "author": "hkgnp",
-      "repo": "hkgnp/darwis-mathlive-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/darwis-mathlive-plugin",
       "icon": "./icon.svg",
       "effect": true,
       "id": "darwis-mathlive-plugin",
       "addedAt": 1681456468000
+    },
+    {
+      "title": "DB Activity Heatmap",
+      "description": "A toolbar heatmap showing how many blocks you create each day across a Logseq DB graph.",
+      "author": "vivanotica",
+      "repo": "vivanotica/logseq-plugin-heatmap",
+      "icon": "logo.png",
+      "effect": false,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "db-activity-heatmap",
+      "addedAt": 1785140369000
+    },
+    {
+      "title": "db-block-extractor",
+      "description": "Extract the Linked References Contents of a Tag (or a Page) to an MD file.",
+      "author": "inchanS",
+      "repo": "inchanS/logseq-block-extractor-db",
+      "icon": "icon.png",
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "db-block-extractor",
+      "addedAt": 1784009888000
+    },
+    {
+      "title": "Degrande Bullet Threading",
+      "description": "Colorful active-path bullet threading for Logseq DB graphs with accent colors, rainbow mode, adjustable width, shape, and motion.",
+      "author": "mugpet",
+      "repo": "mugpet/logseq-db-degrande-bullet-threading",
+      "icon": "icon.svg",
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "degrande-bullet-threading",
+      "addedAt": 1776179494000
+    },
+    {
+      "title": "Degrande Calendar",
+      "description": "Degrande Calendar adds a focused week bar to Logseq DB journals with fast day navigation and animated week browsing.",
+      "author": "mugpet",
+      "repo": "mugpet/logseq-db-degrande-calendar",
+      "icon": "icon.svg",
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "degrande-calendar",
+      "addedAt": 1776032077000
+    },
+    {
+      "title": "Degrande Colors",
+      "description": "A styling panel for Logseq DB graphs with tag colors, live gradients, and quick visual controls.",
+      "author": "mugpet",
+      "repo": "mugpet/logseq-db-degrande-colors",
+      "icon": "icon.svg",
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "degrande-colors",
+      "addedAt": 1775134940000
     },
     {
       "title": "flomo_memos_sync",
@@ -70,6 +217,40 @@
       "addedAt": 1652944875000
     },
     {
+      "title": "Fuzzy Search",
+      "description": "Fuzzy search for Logseq with typo tolerance and relevance ranking.",
+      "author": "Peter Denham",
+      "repo": "peterdenham/logseq-fuzzy-search",
+      "icon": "./icon.svg",
+      "effect": false,
+      "supportsDB": true,
+      "id": "fuzzy-search",
+      "addedAt": 1771126791000
+    },
+    {
+      "title": "GitSeq",
+      "description": "Encrypted git sync for Logseq. One keystroke to commit & push.",
+      "author": "Maxim Khomiakov",
+      "repo": "pihalf/gitseq",
+      "icon": "logo.png",
+      "theme": false,
+      "effect": false,
+      "id": "gitseq",
+      "addedAt": 1776249481000
+    },
+    {
+      "title": "Adwaita for Logseq",
+      "description": "Makes Logseq look like a native app on the Linux GNOME desktop environment: Adwaita surfaces and metrics, one merged headerbar, round window controls. Light and dark, with the GNOME accent colours.",
+      "author": "CR0CKER",
+      "repo": "CR0CKER/adwaita-for-logseq",
+      "icon": "icon.png",
+      "theme": true,
+      "effect": false,
+      "supportsDB": true,
+      "id": "gnome-adwaita-theme",
+      "addedAt": 1789053531000
+    },
+    {
       "title": "OddBox - Gruvbox Theme for LogSeq",
       "description": "A theme for LogSeq based on the popular Gruvbox color theme.",
       "author": "Kai Klostermann",
@@ -78,6 +259,18 @@
       "theme": true,
       "id": "gruvbox-theme",
       "addedAt": 1727897099000
+    },
+    {
+      "title": "Habitude — Page export",
+      "description": "Review and locally export the current Markdown page for Habitude. 한국어·English. Text-only file import; no background sync.",
+      "author": "Habitude",
+      "repo": "legott-ai/habitude-logseq-plugin",
+      "supportsDB": false,
+      "supportsDBOnly": false,
+      "web": false,
+      "effect": false,
+      "id": "habitude-logseq-export",
+      "addedAt": 1793641426000
     },
     {
       "title": "Hanzi Writer Integration",
@@ -99,6 +292,42 @@
       "theme": true,
       "id": "harmony-theme",
       "addedAt": 1649430404000
+    },
+    {
+      "title": "Highlight Colorizer",
+      "description": "Color highlighted text with readable directives and a floating palette while editing Logseq blocks.",
+      "author": "TKnifer",
+      "repo": "TKnifer/logseq-highlight-colorizer",
+      "effect": true,
+      "sponsors": [],
+      "web": false,
+      "supportsDB": false,
+      "supportsDBOnly": false,
+      "id": "highlight-colorizer",
+      "addedAt": 1783759020000
+    },
+    {
+      "title": "iA Writer Theme",
+      "description": "An iA Writer-inspired theme for Logseq",
+      "author": "Rahul Somani",
+      "repo": "rsomani95/logseq-iawriter-theme",
+      "icon": "icon.svg",
+      "theme": true,
+      "supportsDB": true,
+      "id": "iawriter-theme",
+      "addedAt": 1781111382000
+    },
+    {
+      "title": "Ledger & Worth",
+      "description": "Journal accounting, monthly cash-flow reports, and net worth tracking for Logseq DB graphs.",
+      "author": "killain-best",
+      "repo": "killain-best/logseq-accounting",
+      "icon": "icon.svg",
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "ledger-worth",
+      "addedAt": 1786441598000
     },
     {
       "title": "Log-Stats",
@@ -140,14 +369,50 @@
       "addedAt": 1668437633000
     },
     {
+      "title": "Advanced Markdown Table Editor",
+      "description": "An advanced markdown table editor for Logseq. Blocks whose content is a markdown table render as a live, editable table with toolbar, context menu, drag-to-reorder, sort, and keyboard shortcuts. The block's raw markdown stays the source of truth.",
+      "author": "VictorVow",
+      "repo": "VictorVow/logseq-plugin-advanced-markdown-table",
+      "icon": "icon.png",
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-advanced-markdown-table",
+      "addedAt": 1779305274000
+    },
+    {
       "title": "Agenda",
       "description": "An agenda manager plugin for logseq",
       "author": "haydenull",
       "repo": "haydenull/logseq-plugin-agenda",
       "icon": "icon.png",
       "effect": true,
+      "supportsDB": false,
       "id": "logseq-agenda",
       "addedAt": 1646486302000
+    },
+    {
+      "title": "Agenda & Pomodoro",
+      "description": "Agenda views (month / today / backlog / kanban) with a built-in pomodoro timer. For Logseq DB graphs. Based on logseq-plugin-agenda.",
+      "author": "Inf-bit",
+      "repo": "Inf-bit/logseq-agenda-pomodoro",
+      "icon": "./icon.png",
+      "effect": true,
+      "supportsDB": true,
+      "id": "logseq-agenda-pomodoro",
+      "addedAt": 1793675582000
+    },
+    {
+      "title": "AI Actions",
+      "description": "AI-driven actions on Logseq blocks (DB graphs only) — spellcheck, grammar, rewrite, summarize, vision actions via a local OpenAI-compatible endpoint (LM Studio / Ollama).",
+      "author": "Danzu",
+      "repo": "hdansou/logseq-ai-actions",
+      "icon": "./icon.svg",
+      "theme": false,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-ai-actions",
+      "addedAt": 1777775922000
     },
     {
       "title": "AI Assistant",
@@ -166,6 +431,40 @@
       "effect": true,
       "id": "logseq-ai-auto-tags",
       "addedAt": 1698845571000
+    },
+    {
+      "title": "AI Chat Assistant",
+      "description": "Powerful AI chat integration with multi-provider support (OpenAI, Ollama), streaming responses, and conversation history.",
+      "author": "albilu",
+      "repo": "albilu/logseq-ai-chat-assistant",
+      "icon": "./icon.svg",
+      "theme": false,
+      "web": false,
+      "effect": false,
+      "supportsDB": false,
+      "supportsDBOnly": false,
+      "id": "logseq-ai-chat-assistant",
+      "addedAt": 1780226596000
+    },
+    {
+      "title": "Logseq AI Hub",
+      "description": "Turn Logseq into an AI orchestration hub: /LLM command with on-demand MCP tools and memory, autonomous job runner, event hub, secrets vault, and an MCP server exposing your graph to Claude and other agents.",
+      "author": "Escherbridge",
+      "repo": "Escherbridge/logseq-ai-hub",
+      "icon": "icon.png",
+      "sponsors": [],
+      "id": "logseq-ai-hub",
+      "addedAt": 1791121823000
+    },
+    {
+      "title": "AI Journal for Logseq",
+      "description": "Import AI-written daily journal markdown into Logseq journal pages with /journal.",
+      "author": "John Lin",
+      "repo": "John-Lin/logseq-journal-plugin",
+      "icon": "icon.png",
+      "effect": true,
+      "id": "logseq-ai-journal",
+      "addedAt": 1773939989000
     },
     {
       "title": "AI Query generator",
@@ -211,8 +510,26 @@
         "https://github.com/sponsors/debanjandhar12",
         "https://www.buymeacoffee.com/debanjandhar12"
       ],
+      "web": true,
+      "supportsDB": true,
+      "supportsDBOnly": false,
       "id": "logseq-anki-sync",
       "addedAt": 1639308679000
+    },
+    {
+      "title": "Logseq Anki Sync (Legacy)",
+      "description": "Legacy (older) version of logseq anki sync plugin.",
+      "author": "debanjandhar12",
+      "repo": "debanjandhar12/logseq-anki-sync-legacy",
+      "icon": "./icon.png",
+      "effect": true,
+      "sponsors": [
+        "https://github.com/sponsors/debanjandhar12",
+        "https://www.buymeacoffee.com/debanjandhar12"
+      ],
+      "supportsDB": false,
+      "id": "logseq-anki-sync-legacy",
+      "addedAt": 1778265052000
     },
     {
       "title": "Arc Theme",
@@ -259,6 +576,19 @@
       "addedAt": 1697553832000
     },
     {
+      "title": "Async Task Timer",
+      "description": "Schedule follow-ups on task blocks, receive reminders and review their history in Logseq 2.x DB graphs.",
+      "author": "hzphzp",
+      "repo": "hzphzp/logseq-async-task-timer",
+      "icon": "logo.svg",
+      "theme": false,
+      "effect": false,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-async-task-timer",
+      "addedAt": 1771923189000
+    },
+    {
       "title": "Atlas Theme",
       "description": "Atlas theme provides a pure and distraction-free experience with always a dark sidebar.",
       "author": "Seth Fair",
@@ -267,6 +597,22 @@
       "theme": true,
       "id": "logseq-atlas-theme",
       "addedAt": 1635888951000
+    },
+    {
+      "title": "Atlassian Linker",
+      "description": "Rewrite Atlassian Cloud links in DB graphs to Jira and Confluence titles.",
+      "author": "EINDEX",
+      "repo": "EINDEX/logseq-atlassian-db-plugin",
+      "icon": "./icon.png",
+      "sponsors": [
+        "https://github.com/sponsors/EINDEX"
+      ],
+      "web": true,
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-atlassian-linker",
+      "addedAt": 1778157157000
     },
     {
       "title": "Atmos theme",
@@ -285,8 +631,33 @@
       "repo": "b-yp/logseq-audio-memo",
       "icon": "./logo.svg",
       "effect": true,
+      "supportsDB": true,
       "id": "logseq-audio-memo",
       "addedAt": 1687202635000
+    },
+    {
+      "title": "Aura Dark",
+      "description": "Deep purple dark theme ported from VS Code Aura Dark, with bundled Hack Nerd Font Mono",
+      "author": "tsfEmpaty",
+      "repo": "tsfEmpaty/logseq-aura-dark-theme",
+      "icon": "icon.png",
+      "theme": true,
+      "supportsDB": true,
+      "id": "logseq-aura-dark-theme",
+      "addedAt": 1793271518000
+    },
+    {
+      "title": "Auto List Continuation",
+      "description": "Automatically continues bullet (-, *, +), numbered (1.), and lettered (a.) lists when pressing Shift+Enter inside a single block node. Keeps cohesive lists in one block without node bloat. Note: currently tested on the DB version only.",
+      "author": "Xanaxus",
+      "repo": "Xanaxus/Logseq-Auto-List",
+      "icon": "./icon.png",
+      "effect": true,
+      "web": false,
+      "supportsDB": true,
+      "supportsDBOnly": false,
+      "id": "logseq-auto-list",
+      "addedAt": 1780485663000
     },
     {
       "title": "AutoClass",
@@ -308,6 +679,18 @@
       "addedAt": 1745080690000
     },
     {
+      "title": "logseq-autolink-plugin",
+      "name": "logseq-autolink-plugin",
+      "description": "Automatically wrap mentions of existing pages in `[[...]]` as you write, so your graph stays connected without manual linking.",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-autolink-plugin",
+      "icon": "./icon.svg",
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-autolink-plugin",
+      "addedAt": 1778996313000
+    },
+    {
       "title": "Automatic Linker",
       "description": "A plugin to automatically link to existing pages while typing or parse a block for potential links",
       "author": "Aryan Sawhney",
@@ -316,8 +699,24 @@
       "sponsors": [
         "https://www.buymeacoffee.com/sawhney17"
       ],
+      "supportsDB": false,
       "id": "logseq-automatic-linker",
       "addedAt": 1651697819000
+    },
+    {
+      "title": "Automatic Linker International",
+      "description": "A plugin to automatically create links.",
+      "author": "Marat Zimnurov",
+      "repo": "the-homeless-god/logseq-automatic-linker-international",
+      "icon": "",
+      "theme": false,
+      "sponsors": [],
+      "web": false,
+      "effect": false,
+      "supportsDB": false,
+      "supportsDBOnly": false,
+      "id": "logseq-automatic-linker-international",
+      "addedAt": 1771794386631
     },
     {
       "title": "Awesome Content",
@@ -342,8 +741,21 @@
         "https://www.buymeacoffee.com/yoyurec"
       ],
       "effect": true,
+      "supportsDB": true,
       "id": "logseq-awesome-links",
       "addedAt": 1663885581000
+    },
+    {
+      "title": "Awesome Links DB",
+      "description": "Icons and colors for internal links, inherited from their tag, and favicons for external links. For database graphs.",
+      "author": "MrModest",
+      "repo": "MrModest/logseq-awesome-links-db",
+      "icon": "./icon.png",
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-awesome-links-db",
+      "addedAt": 1788200835000
     },
     {
       "title": "Awesome Props",
@@ -368,6 +780,7 @@
         "https://www.buymeacoffee.com/yoyurec"
       ],
       "effect": true,
+      "supportsDB": true,
       "id": "logseq-awesome-styler",
       "addedAt": 1664733642000
     },
@@ -381,6 +794,7 @@
         "https://www.buymeacoffee.com/yoyurec"
       ],
       "effect": true,
+      "supportsDB": false,
       "id": "logseq-awesome-ui",
       "addedAt": 1664472306000
     },
@@ -395,6 +809,7 @@
         "https://www.buymeacoffee.com/yoyurec"
       ],
       "effect": true,
+      "supportsDB": false,
       "id": "logseq-banners-plugin",
       "addedAt": 1656355151000
     },
@@ -422,6 +837,41 @@
       "addedAt": 1637514822000
     },
     {
+      "title": "Bermaid - Better Mermaid",
+      "description": "Bermaid (Better Mermaid): fast, lightweight Mermaid diagrams for Logseq, rendered with Pele",
+      "author": "Danzu",
+      "repo": "hdansou/logseq-bermaid",
+      "icon": "./icon.svg",
+      "theme": false,
+      "web": true,
+      "supportsDB": true,
+      "supportsDBOnly": false,
+      "id": "logseq-bermaid",
+      "addedAt": 1777777542000
+    },
+    {
+      "title": "Better Graph",
+      "description": "Explore connections between pages, blocks, and tags in Logseq DB graphs.",
+      "author": "vivanotica",
+      "repo": "vivanotica/logseq-better-graph",
+      "icon": "./logo.svg",
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-better-graph",
+      "addedAt": 1791865080000
+    },
+    {
+      "title": "Better Mermaid",
+      "description": "Interactive, offline Mermaid diagrams with pan, zoom, Monaco editing, and SVG/PNG export.",
+      "author": "MMMartt",
+      "repo": "MMMartt/logseq-better-mermaid",
+      "icon": "./icon.svg",
+      "effect": true,
+      "supportsDB": false,
+      "id": "logseq-better-mermaid",
+      "addedAt": 1784711554000
+    },
+    {
       "title": "BetterWorkflow",
       "description": "Use a visual editor to create custom workflows and cycle though them with a simple click.",
       "author": "AlonX2",
@@ -435,6 +885,18 @@
       "addedAt": 1737112776000
     },
     {
+      "title": "logseq-bettersearch-plugin",
+      "name": "logseq-bettersearch-plugin",
+      "description": "A powerful, sidecar-style fuzzy search and replace utility for Logseq.",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-bettersearch-plugin",
+      "icon": "./icon.svg",
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-bettersearch-plugin",
+      "addedAt": 1767461338000
+    },
+    {
       "title": "Logseq Bidi",
       "description": "A Logseq plugin for adding bidirectional text support, making it possible to manage knowledge in both LTR and RTL languages.",
       "author": "Mostafa Ahangarha",
@@ -443,6 +905,16 @@
       "effect": true,
       "id": "logseq-bidi",
       "addedAt": 1692823029000
+    },
+    {
+      "title": "Biolume 26 Theme",
+      "description": "A futuristic organic theme blending Digital Flora with Electric Bioluminescence aesthetics. Features Neo-Mint and Electric Violet accents in dark mode, Deep Teal and Coral in light mode.",
+      "author": "Martin Möller",
+      "repo": "martinmoeller/logseq-biolume-26-theme",
+      "icon": "icon.svg",
+      "theme": true,
+      "id": "logseq-biolume-26-theme",
+      "addedAt": 1771090724000
     },
     {
       "title": "Bionic Speedreader",
@@ -467,6 +939,7 @@
         "https://www.buymeacoffee.com/vipzhicheng"
       ],
       "effect": true,
+      "supportsDB": false,
       "id": "logseq-block-calendar",
       "addedAt": 1657782839000
     },
@@ -479,6 +952,16 @@
       "effect": true,
       "id": "logseq-block-extractor",
       "addedAt": 1749134828000
+    },
+    {
+      "title": "Logseq Block Paste Convert",
+      "description": "Automatically convert pasted block references into readable links",
+      "author": "stelvetica",
+      "repo": "stelvetica/logseq-block-paste-convert",
+      "icon": "icon.png",
+      "effect": true,
+      "id": "logseq-block-paste-convert",
+      "addedAt": 1778139445000
     },
     {
       "title": "Block Tabs",
@@ -496,8 +979,24 @@
       "author": "hyrijk",
       "icon": "icon.png",
       "repo": "hyrijk/logseq-plugin-block-to-page",
+      "supportsDB": false,
       "id": "logseq-block-to-page",
       "addedAt": 1632930559000
+    },
+    {
+      "title": "Block to Page DB",
+      "description": "Turn a block with children into a DB graph page.",
+      "author": "EINDEX",
+      "repo": "eindex/logseq-plugin-block-to-page-db",
+      "icon": "./icon.svg",
+      "sponsors": [
+        "https://github.com/sponsors/EINDEX"
+      ],
+      "web": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-block-to-page-db",
+      "addedAt": 1777287083000
     },
     {
       "title": "Block Navigation",
@@ -560,6 +1059,7 @@
       "description": "Add bullet threading to your active blocks in Logseq.",
       "author": "pengx17",
       "icon": "./logo.png",
+      "supportsDB": true,
       "repo": "pengx17/logseq-plugin-bullet-threading",
       "id": "logseq-bullet-threading",
       "addedAt": 1640832284000
@@ -574,6 +1074,7 @@
         "https://www.buymeacoffee.com/sawhney17"
       ],
       "effect": true,
+      "supportsDB": false,
       "id": "logseq-calendars-plugin",
       "addedAt": 1643369830000
     },
@@ -604,12 +1105,25 @@
       "addedAt": 1696159123000
     },
     {
+      "title": "Callout Manager",
+      "description": "Tag-driven callout styling for Logseq blocks — icons, labels, colored backgrounds with nested visual hierarchy. Four display modes (inline, container, icon, admonition), 28 predefined tags across 7 color groups, with optional cascade-to-children. DB graphs only.",
+      "author": "Danzu",
+      "repo": "hdansou/Logseq-callout",
+      "icon": "./icon.svg",
+      "theme": false,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-callout",
+      "addedAt": 1777694626000
+    },
+    {
       "title": "logseq-calview-plugin",
       "name": "logseq-calview-plugin",
       "description": "This plugin offers a calendar from within Logseq that captures your blocks with event parameters in a calendar view.",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-calview-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-calview-plugin",
       "icon": "./icon.svg",
+      "supportsDB": true,
       "id": "logseq-calview-plugin",
       "addedAt": 1645373555000
     },
@@ -655,10 +1169,13 @@
     {
       "title": "logseq-chartrender-plugin",
       "name": "logseq-chartrender-plugin",
-      "description": "Create pie, line, bar and area charts using block data. Allows changing of chart type and colours on the fly!",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-chartrender-plugin",
+      "description": "Easily create pie, line and bar charts using data from your graph.",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-chartrender-plugin",
       "icon": "./icon.svg",
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "effect": true,
       "id": "logseq-chartrender-plugin",
       "addedAt": 1640968345000
     },
@@ -674,6 +1191,16 @@
       ],
       "id": "logseq-chatgpt-plugin",
       "addedAt": 1679558997000
+    },
+    {
+      "title": "Checklist Progress Indicator",
+      "description": "Automatically adds progress indicators to checklist blocks, showing completion status like (2/5) based on child checkbox items",
+      "author": "P. Kerim Friedman",
+      "repo": "kerim/logseq-checklist",
+      "icon": "icon.png",
+      "supportsDBOnly": true,
+      "id": "logseq-checklist",
+      "addedAt": 1765800511000
     },
     {
       "title": "Logseq Chess",
@@ -709,6 +1236,16 @@
       "addedAt": 1659905299000
     },
     {
+      "title": "CipherBlock – OpenPGP Encryption",
+      "description": "OpenPGP-compatible encryption and decryption of block content with multi-recipient support, vault pages, and GnuPG compatibility",
+      "author": "indraginanjar",
+      "repo": "indraginanjar/cipherblock-logseq-openpgp-plugin",
+      "icon": "./icon.png",
+      "effect": true,
+      "id": "logseq-cipherblock",
+      "addedAt": 1774607489000
+    },
+    {
       "title": "Citation Manager",
       "description": "A 100% local plugin to integrate with *any* bibtex compatible markdown editor including Zotero and Paperpil",
       "author": "Aryan Sawhney",
@@ -732,12 +1269,36 @@
       "addedAt": 1652358745000
     },
     {
+      "title": "Claude Code (WSL)",
+      "description": "Open Claude Code on your Logseq graph directory in a new Windows Terminal via WSL. Adds a toolbar button, a command-palette entry and a slash command.",
+      "author": "teddyhoss",
+      "repo": "teddyhoss/claudecode_logseq_wsl",
+      "icon": "icon.svg",
+      "theme": false,
+      "supportsDB": true,
+      "id": "logseq-claude-code-wsl",
+      "addedAt": 1778779344000
+    },
+    {
+      "title": "Clean Empty Journals",
+      "description": "Removes empty journal pages from your Logseq graph with a single toolbar click.",
+      "author": "Rino",
+      "repo": "rinodrops/logseq-clean-journals",
+      "icon": "icon.png",
+      "theme": false,
+      "supportsDB": true,
+      "web": true,
+      "id": "logseq-clean-journals",
+      "addedAt": 1777564000000
+    },
+    {
       "title": "logseq-clock-plugin",
       "name": "logseq-clock-plugin",
       "description": "This simple plugin puts in a clock in your toolbar. Offers the option to show seconds or in 12/24 hour formats.",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-clock-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-clock-plugin",
       "icon": "./icon.svg",
+      "supportsDB": true,
       "id": "logseq-clock-plugin",
       "addedAt": 1669778695000
     },
@@ -748,6 +1309,28 @@
       "repo": "PerfectPan/logseq-plugin-code-formatter",
       "id": "logseq-code-formatter",
       "addedAt": 1668355462000
+    },
+    {
+      "title": "Codex Chat Links",
+      "description": "Paste Codex chat links with readable titles and inline icons into Logseq blocks on macOS.",
+      "author": "hzphzp",
+      "repo": "hzphzp/logseq-codex-links",
+      "icon": "icon.svg",
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-codex-links",
+      "addedAt": 1794280236000
+    },
+    {
+      "title": "Coding CLI Monitor",
+      "description": "Monitor wrapped coding CLI sessions and surface working or attention states in Logseq.",
+      "author": "Kristin Day",
+      "repo": "Day-in-the-Country-LLC/logseq-coding-cli-monitor",
+      "icon": "./icon.svg",
+      "effect": true,
+      "id": "logseq-coding-cli-monitor",
+      "addedAt": 1777294086000
     },
     {
       "title": "Color Markup",
@@ -788,6 +1371,19 @@
       "addedAt": 1638514760000
     },
     {
+      "title": "Complete Export",
+      "description": "Export Logseq DB pages, branches, embeds and query collections to DOCX, PDF, HTML, Markdown and JSON.",
+      "author": "bgrimes-git",
+      "repo": "bgrimes-git/logseq-complete-export",
+      "theme": false,
+      "web": false,
+      "effect": false,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-complete-export",
+      "addedAt": 1791601479000
+    },
+    {
       "title": "Logseq Composer",
       "description": "Connect your notes to any LLM using RAG & LiteLLM. Supports any model (OpenAI, Claude, DeepSeek, etc.)",
       "author": "Martin Minarik",
@@ -796,6 +1392,17 @@
       "effect": true,
       "id": "logseq-composer",
       "addedAt": 1744406282000
+    },
+    {
+      "title": "Con§tel",
+      "description": "Split view: interactive constellation graph alongside the native editor. Navigate your knowledge graph with search, property filters, and navigation history.",
+      "author": "hspencer",
+      "repo": "hspencer/logseq-constel",
+      "icon": "./icon.svg",
+      "theme": false,
+      "effect": false,
+      "id": "logseq-constel",
+      "addedAt": 1773741046000
     },
     {
       "title": "Logseq Copilot",
@@ -816,6 +1423,7 @@
       "author": "vyleung",
       "icon": "icon.png",
       "effect": true,
+      "supportsDB": true,
       "id": "logseq-copy-code-plugin",
       "addedAt": 1652029079000
     },
@@ -848,6 +1456,18 @@
       "effect": true,
       "id": "logseq-crypto",
       "addedAt": 1715372773000
+    },
+    {
+      "title": "Curtain - Hide & Redact",
+      "description": "Hide spoilers from view and redact notes from AI agents. Blur or conceal any block, page or selected text, and mark content so AI assistants reading your graph skip it.",
+      "author": "Danzu",
+      "repo": "hdansou/logseq-curtain",
+      "icon": "./icon.svg",
+      "theme": false,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-curtain",
+      "addedAt": 1789878121000
     },
     {
       "title": "Customized Github Theme",
@@ -901,6 +1521,33 @@
       "addedAt": 1634056271000
     },
     {
+      "title": "Daily Self Esteem",
+      "description": "Self-esteem journaling for Logseq with guided daily prompts, weekly reviews and monthly reflections.",
+      "author": "wiegi",
+      "repo": "wiegi/logseq-daily-self-esteem",
+      "icon": "./icon.svg",
+      "theme": false,
+      "sponsors": [
+        "https://www.buymeacoffee.com/wiegi"
+      ],
+      "web": false,
+      "effect": false,
+      "supportsDB": false,
+      "supportsDBOnly": false,
+      "id": "logseq-daily-self-esteem",
+      "addedAt": 1778404060000
+    },
+    {
+      "title": "Data Query",
+      "description": "(Beta) Typed tables, scatter and bar charts for property blocks. Write a space-separated query like `#experiment seed==0 loss<1` in {{renderer :DQtable}}, :DQscatter or :DQbar.",
+      "author": "gyp0bt",
+      "repo": "gyp0bt/logseq-dataquery",
+      "icon": "icon.png",
+      "effect": true,
+      "id": "logseq-dataquery",
+      "addedAt": 1791385090000
+    },
+    {
       "title": "Date-Between",
       "description": "Display date between today",
       "author": "Cologler",
@@ -912,10 +1559,12 @@
       "title": "logseq-datenlp-plugin",
       "name": "logseq-datenlp-plugin",
       "description": "This super simple plugin uses NLP to parse your content for dates and times so that they can be easily tracked through your yournal pages!",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-datenlp-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-datenlp-plugin",
       "icon": "./icon.svg",
-      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "effect": false,
       "id": "logseq-datenlp-plugin",
       "addedAt": 1642436252000
     },
@@ -931,6 +1580,44 @@
       ],
       "id": "logseq-datetag-plugin",
       "addedAt": 1644179668000
+    },
+    {
+      "title": "Days Matter",
+      "description": "Show birthday / anniversary / countdown reminders from page properties in your Logseq journal — Days Matter style.",
+      "author": "Zhizhen He",
+      "repo": "hezhizhen/logseq-days-matter",
+      "icon": "./icon.png",
+      "id": "logseq-days-matter",
+      "addedAt": 1782715066000
+    },
+    {
+      "title": "DB Banner",
+      "description": "Journal banner for Logseq DB graphs: a local wallpaper with a month calendar, day/week/year/life progress bars and a quote of the day.",
+      "author": "Asaki14",
+      "repo": "Asaki14/logseq-db-banner",
+      "icon": "icon.png",
+      "theme": false,
+      "web": false,
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-db-banner",
+      "addedAt": 1784970670000
+    },
+    {
+      "title": "DB Favorite Tree",
+      "description": "Render favorite pages as a property-driven tree for Logseq DB graph.",
+      "author": "yanhaizhe",
+      "repo": "yanhaizhe/logseq-db-favorite-tree",
+      "icon": "icon.svg",
+      "theme": false,
+      "web": false,
+      "effect": false,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "version": "1.1.1",
+      "id": "logseq-db-favorite-tree",
+      "addedAt": 1777199661000
     },
     {
       "title": "Logseq Deadline Countdown",
@@ -966,6 +1653,7 @@
       "author": "npgrosser",
       "repo": "npgrosser/logseq-diagrams-as-code",
       "icon": "icon.png",
+      "supportsDB": true,
       "id": "logseq-diagrams-as-code",
       "addedAt": 1645403023000
     },
@@ -992,6 +1680,15 @@
       "addedAt": 1662207076000
     },
     {
+      "title": "Logseq Dictionary v2",
+      "description": "Define words and make them into cards.",
+      "author": "arito7",
+      "repo": "arito7/logseq-dictionary-v2",
+      "icon": "icon.png",
+      "id": "logseq-dictionary-v2",
+      "addedAt": 1789872016000
+    },
+    {
       "title": "Discourse Graphs",
       "description": "A plugin enabling Discourse Graph workflows in Logseq",
       "author": "Aryan Sawhney",
@@ -1015,6 +1712,17 @@
       "addedAt": 1686398234000
     },
     {
+      "title": "Doc Agent",
+      "description": "An AI assistant for Logseq",
+      "author": "Stefan Kaufmann",
+      "repo": "secondbrain-tools/logseq-doc-agent",
+      "icon": "icon.png",
+      "effect": true,
+      "supportsDB": false,
+      "id": "logseq-doc-agent",
+      "addedAt": 1772916268000
+    },
+    {
       "title": "DONE time",
       "description": "Adds a timestamp property to a task when it's marked as DONE",
       "author": "Menno Finlay-Smits",
@@ -1032,6 +1740,16 @@
       "theme": true,
       "id": "logseq-dracula-theme",
       "addedAt": 1632324168000
+    },
+    {
+      "title": "Drawio integration (DB)",
+      "description": "Allows you to see/edit/save .drawio files.",
+      "author": "Satoriq",
+      "repo": "Satoriq/logseq-drawio-integration",
+      "icon": "./icon.svg",
+      "supportsDBOnly": true,
+      "id": "logseq-drawio-integration",
+      "addedAt": 1777222042000
     },
     {
       "title": "Drawio Plugin",
@@ -1091,6 +1809,7 @@
       "author": "walsvid",
       "repo": "walsvid/logseq-emoji-picker-fork",
       "icon": "./logo.png",
+      "supportsDB": true,
       "id": "logseq-emoji-picker-fork",
       "addedAt": 1657039359000
     },
@@ -1107,6 +1826,17 @@
       "effect": true,
       "id": "logseq-emoji-shortcodes",
       "addedAt": 1682760159000
+    },
+    {
+      "title": "EPUB Export",
+      "description": "Export a graph to a navigable EPUB for e-readers (KOReader, Boox, Kobo): tappable [[links]] and aliases, #tag indexes, linked references, embedded images and a generated cover. Works with file graphs and DB graphs.",
+      "author": "CR0CKER",
+      "repo": "CR0CKER/logseq-epub-export",
+      "icon": "icon.png",
+      "effect": true,
+      "supportsDB": true,
+      "id": "logseq-epub-export",
+      "addedAt": 1789581926000
     },
     {
       "title": "Everforest",
@@ -1127,6 +1857,28 @@
       "effect": true,
       "id": "logseq-excalidraw",
       "addedAt": 1682508566000
+    },
+    {
+      "title": "Logseq Excalidraw DB",
+      "description": "Premium, Apple-style Excalidraw integration with DB storage and Chinese font support.",
+      "author": "Eason",
+      "repo": "GeoffBao/logseq-excalidraw-db",
+      "icon": "logo.png",
+      "theme": false,
+      "effect": false,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-excalidraw-db",
+      "addedAt": 1769620739000
+    },
+    {
+      "title": "Expand by Level",
+      "description": "Collapse or expand all blocks by nesting level with keyboard shortcuts (default: Alt+1-8).",
+      "author": "Guillaume Ponçon",
+      "repo": "darkone-linux/logseq-expand-by-level",
+      "icon": "./icon.png",
+      "id": "logseq-expand-by-level",
+      "addedAt": 1779846998000
     },
     {
       "title": "Export Block",
@@ -1161,17 +1913,38 @@
       "addedAt": 1633371656000
     },
     {
+      "title": "logseq-fediverse-plugin",
+      "name": "logseq-fediverse-plugin",
+      "description": "An integration plugin that connects your graph directly to the Fediverse (GoToSocial, Mastodon, and other Mastodon-API compatible platforms.",
+      "author": "jagedn",
+      "repo": "incsteps/logseq-fediverse-plugin",
+      "icon": "./icon.png",
+      "id": "logseq-fediverse-plugin",
+      "addedAt": 1790267535000
+    },
+    {
       "title": "Fenced code plus",
       "description": "A Logseq plugin for missing types of fenced code.",
       "repo": "xyhp915/logseq-fenced-code-plus",
       "author": "xyhp915",
       "icon": "icon.png",
+      "supportsDB": false,
       "effect": true,
       "sponsors": [
         "https://opencollective.com/logseq"
       ],
       "id": "logseq-fenced-code-plus",
       "addedAt": 1651558701000
+    },
+    {
+      "title": "Fetch TODOs",
+      "description": "Fetch TODO items from a referenced page and insert links to selected tasks.",
+      "author": "Akshat",
+      "repo": "ak127a/logseq-fetch-todos-plugin",
+      "icon": "logo.png",
+      "supportsDB": false,
+      "id": "logseq-fetch-todos-plugin",
+      "addedAt": 1774586926000
     },
     {
       "title": "Figma Integration",
@@ -1182,6 +1955,17 @@
       "effect": true,
       "id": "logseq-figma",
       "addedAt": 1698154805000
+    },
+    {
+      "title": "File Explorer",
+      "description": "Obsidian-style file explorer for Logseq's left sidebar — Files & Pages views, right-click menu, drag-and-drop.",
+      "author": "kendreaditya",
+      "repo": "kendreaditya/logseq-file-explorer",
+      "icon": "icon.svg",
+      "theme": false,
+      "effect": true,
+      "id": "logseq-file-explorer",
+      "addedAt": 1776452982000
     },
     {
       "title": "File Manager",
@@ -1223,7 +2007,8 @@
       "author": "benjypng",
       "repo": "benjypng/logseq-filterpage-plugin",
       "icon": "./icon.svg",
-      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
       "id": "logseq-filterpage-plugin",
       "addedAt": 1725090030000
     },
@@ -1278,6 +2063,7 @@
       "repo": "sethfair/logseq-focus-mode",
       "icon": "icon.png",
       "theme": false,
+      "supportsDB": false,
       "id": "logseq-focus-mode",
       "addedAt": 1637215252000
     },
@@ -1290,6 +2076,19 @@
       "addedAt": 1686944280000
     },
     {
+      "title": "Table Editor",
+      "description": "Editable tables with formulas, typed columns, sorting and filtering, plus side-by-side page navigation.",
+      "author": "Mknc-j",
+      "repo": "Mknc-j/logseq-table-editor",
+      "icon": "icon.svg",
+      "theme": false,
+      "effect": true,
+      "web": false,
+      "supportsDB": false,
+      "id": "logseq-form-flow",
+      "addedAt": 1789290551000
+    },
+    {
       "title": "Logseq LaTex Formula OCR",
       "description": "Convert LaTex formula images from the clipboard into LaTex code",
       "repo": "olmobaldoni/logseq-formula-ocr-plugin",
@@ -1298,6 +2097,19 @@
       "effect": true,
       "id": "logseq-formula-ocr-plugin",
       "addedAt": 1700261427000
+    },
+    {
+      "title": "logseq-freehand-plugin",
+      "name": "logseq-freehand-plugin",
+      "description": "Embed simple, hand-drawn sketches and diagrams directly into your Logseq notes.",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-freehand-plugin",
+      "icon": "./icon.svg",
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "effect": true,
+      "id": "logseq-freehand-plugin",
+      "addedAt": 1767073541000
     },
     {
       "title": "Logseq Furigana",
@@ -1312,6 +2124,17 @@
       "effect": true,
       "id": "logseq-furigana",
       "addedAt": 1682760159000
+    },
+    {
+      "title": "Furigana Ruby (^^ Syntax)",
+      "description": "Renders [base]^^(annotation) ruby/furigana markup inline, following the Markdown Ruby proposal.",
+      "author": "Baksi Li <myself@baksili.codes>",
+      "repo": "BaksiLi/markdown-inline-annotation",
+      "icon": "icon.png",
+      "theme": false,
+      "effect": true,
+      "id": "logseq-furigana-ruby",
+      "addedAt": 1770393524000
     },
     {
       "title": "Logseq Gallery",
@@ -1352,6 +2175,7 @@
       "repo": "haydenull/logseq-plugin-git",
       "icon": "icon.png",
       "effect": true,
+      "supportsDB": false,
       "id": "logseq-git",
       "addedAt": 1651710549000
     },
@@ -1364,6 +2188,19 @@
       "effect": true,
       "id": "logseq-git-diff-since",
       "addedAt": 1690007639000
+    },
+    {
+      "title": "GitHub Auto Sync",
+      "description": "Encrypt and sync your Logseq graph to GitHub with automatic secret scanning. Tag files to encrypt them with age before push.",
+      "author": "Kada Liao",
+      "repo": "kadaliao/logseq-github-auto-sync",
+      "icon": "icon.svg",
+      "theme": false,
+      "effect": true,
+      "web": false,
+      "supportsDB": false,
+      "id": "logseq-github-auto-sync",
+      "addedAt": 1782381614000
     },
     {
       "title": "logseq-github-plugin ",
@@ -1436,6 +2273,15 @@
       "addedAt": 1741252864000
     },
     {
+      "title": "Google Agenda",
+      "description": "Read-only Google Calendar and journal task month view for Logseq.",
+      "author": "albilu",
+      "repo": "albilu/logseq-google-agenda",
+      "icon": "icon.svg",
+      "id": "logseq-google-agenda",
+      "addedAt": 1780483361000
+    },
+    {
       "title": "Google Fonts",
       "description": "Use Google Fonts for rendering.",
       "author": "vipzhicheng",
@@ -1454,6 +2300,17 @@
       "repo": "weynhamz/logseq-google-tasks",
       "id": "logseq-google-tasks",
       "addedAt": 1714997395000
+    },
+    {
+      "title": "GoSaveTool Text Tools",
+      "description": "Word counts with social media and SEO limits, one-click case changes (Title Case, UPPERCASE, slug…) and SRT/WebVTT subtitle conversion for blocks. Works offline.",
+      "author": "gosavetool",
+      "repo": "mitolocya/logseq-gosavetool",
+      "icon": "icon.png",
+      "theme": false,
+      "effect": false,
+      "id": "logseq-gosavetool",
+      "addedAt": 1793562392000
     },
     {
       "title": "Logseq Grammarly",
@@ -1476,8 +2333,21 @@
         "https://ko-fi.com/trashhalo"
       ],
       "effect": true,
+      "supportsDB": false,
       "id": "logseq-graph-analysis",
       "addedAt": 1656323540000
+    },
+    {
+      "title": "Gruvbox DB",
+      "description": "An opaque, adaptive Gruvbox light and dark theme for Logseq DB, with exact #Border block styling and a documented Tabs bridge.",
+      "author": "Shawn Salat",
+      "repo": "ThinkSalat/logseq-gruvbox-db",
+      "icon": "icon.svg",
+      "theme": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-gruvbox-db",
+      "addedAt": 1784846123000
     },
     {
       "title": "Gunmetal Theme",
@@ -1494,6 +2364,7 @@
       "description": "Track habits on daily journal pages.",
       "author": "c6p",
       "repo": "c6p/logseq-habit-tracker",
+      "supportsDB": false,
       "id": "logseq-habit-tracker",
       "addedAt": 1631638933000
     },
@@ -1523,8 +2394,20 @@
       "repo": "pengx17/logseq-plugin-heatmap",
       "icon": "./icon.png",
       "effect": true,
+      "supportsDB": false,
       "id": "logseq-heatmap",
       "addedAt": 1631021796000
+    },
+    {
+      "title": "Heatmap Blocks",
+      "description": "A customizable habit-tracking heatmap plugin that renders visual charts based on data queries",
+      "author": "yuanhan1890",
+      "repo": "yuanhan1890/logseq-plugin-heatmap-blocks",
+      "icon": "./icon.png",
+      "effect": true,
+      "supportsDB": false,
+      "id": "logseq-heatmap-blocks",
+      "addedAt": 1781619379000
     },
     {
       "title": "Helium",
@@ -1533,6 +2416,7 @@
       "author": "vyleung",
       "icon": "icon.png",
       "effect": true,
+      "supportsDB": false,
       "id": "logseq-helium-plugin",
       "addedAt": 1650781091000
     },
@@ -1550,6 +2434,30 @@
       "addedAt": 1686319584000
     },
     {
+      "title": "History Timeline",
+      "description": "Turn #tl-tagged nodes into an interactive, zoomable historical timeline — eras, events and people, filterable by topic and type. DB graphs only.",
+      "author": "P. Kerim Friedman",
+      "repo": "kerim/logseq-history-timeline-plugin",
+      "icon": "icon.svg",
+      "theme": false,
+      "web": false,
+      "effect": false,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-history-timeline-plugin",
+      "addedAt": 1784963931000
+    },
+    {
+      "title": "logseq-hitokoto-yiyan",
+      "description": "Randomly display a sentence at the top of logseq.",
+      "author": "ZYJ-3721",
+      "repo": "ZYJ-3721/logseq-hitokoto-yiyan",
+      "icon": "./icon.png",
+      "effect": true,
+      "id": "logseq-hitokoto-yiyan",
+      "addedAt": 1763307189000
+    },
+    {
       "title": "Hypothesis",
       "description": "Sync hypothes.is annotations to Logseq.",
       "author": "c6p",
@@ -1557,6 +2465,17 @@
       "icon": "./icon.svg",
       "id": "logseq-hypothesis",
       "addedAt": 1631638933000
+    },
+    {
+      "title": "Logseq iCal Sync",
+      "description": "Import events from Google Calendar, iCloud, Outlook, and any iCal-compatible source into your daily notes. Community-maintained fork of the Calendar Plugin with fixes for recurring event timezones, deleted/declined event filtering, and rescheduled event handling.",
+      "author": "CR0CKER",
+      "repo": "CR0CKER/logseq-calendars-plugin",
+      "icon": "./icon.png",
+      "effect": true,
+      "supportsDB": false,
+      "id": "logseq-ical-sync",
+      "addedAt": 1776854774000
     },
     {
       "title": "logseq-image-auto-resizer",
@@ -1618,14 +2537,40 @@
       "addedAt": 1652112699000
     },
     {
+      "title": "Impeller AI: Universal LLM Sidebar",
+      "description": "A universal, LLM-agnostic sidebar assistant for Logseq. Features a native sidebar chat interface, agentic RAG tools (semantic search, graph queries, web search), and task cancellation control.",
+      "author": "TinkerPump (Hanson)",
+      "repo": "hhs456/logseq-impeller-ai",
+      "icon": "logo.png",
+      "effect": true,
+      "supportsDB": true,
+      "id": "logseq-impeller-ai",
+      "addedAt": 1791734741000
+    },
+    {
       "title": "Inbox Telegram",
-      "description": "A Logseq plugin that reads Telegram chat and pull messages to daily journal.",
+      "description": "A Logseq plugin that reads Telegram chat and pull messages to daily journal",
       "author": "shady2k",
       "repo": "shady2k/logseq-inbox-telegram-plugin",
       "icon": "./icon.png",
       "theme": false,
+      "web": false,
+      "effect": true,
       "id": "logseq-inbox-telegram-plugin",
       "addedAt": 1642746924000
+    },
+    {
+      "title": "Inkwell theme",
+      "description": "Quiet, ink-toned themes for Logseq DB graphs, in light and dark. Slate: deep slate and oxblood on Apple system greys.",
+      "author": "Danzu",
+      "repo": "hdansou/logseq-inkwell-theme",
+      "icon": "icon.png",
+      "theme": true,
+      "web": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-inkwell-theme",
+      "addedAt": 1791059189000
     },
     {
       "title": "Logseq insert movie properties",
@@ -1709,11 +2654,26 @@
       "addedAt": 1670347484000
     },
     {
+      "title": "Journal Time Prefix",
+      "description": "Automatically add a local time prefix to top-level blocks in Logseq DB journals.",
+      "author": "Asaki14",
+      "repo": "Asaki14/logseq-journal-time-prefix",
+      "icon": "icon.svg",
+      "theme": false,
+      "web": false,
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-journal-time-prefix",
+      "addedAt": 1784970690000
+    },
+    {
       "title": "Journals calendar",
       "description": "A simple journals calendar plugin for Logseq.",
       "repo": "xyhp915/logseq-journals-calendar",
       "author": "xyhp915",
       "icon": "icon.png",
+      "supportsDB": true,
       "sponsors": [
         "https://opencollective.com/logseq"
       ],
@@ -1730,25 +2690,59 @@
       "addedAt": 1704247563000
     },
     {
+      "title": "JSView",
+      "description": "Simplifies processing and displaying your graph data through javascript.",
+      "author": "Kira Greifeneder (a_green_cat)",
+      "repo": "KiraGreifeneder/logseq-jsview",
+      "icon": "./icon.png",
+      "effect": true,
+      "supportsDB": true,
+      "id": "logseq-jsview",
+      "addedAt": 1792683912000
+    },
+    {
       "title": "logseq-kanban-plugin",
       "name": "logseq-kanban-plugin",
       "description": "Visualise data on a Kanban Board, including drag and drop to update blocks.",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-kanban-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-kanban-plugin",
       "icon": "./icon.svg",
       "effect": true,
+      "supportsDB": true,
       "id": "logseq-kanban-plugin",
       "addedAt": 1639157968000
+    },
+    {
+      "title": "Karakeep Bookmarks Sync",
+      "description": "Sync bookmarks from Karakeep into Logseq DB with configurable bookmark tag and properties.",
+      "author": "gercollo",
+      "repo": "gercollo/karakeep-logseqdb",
+      "icon": "icon.svg",
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-karakeep-plugin",
+      "addedAt": 1773067070000
     },
     {
       "title": "logseq-keywordfrequency-plugin",
       "name": "logseq-keywordfrequency-plugin",
       "description": "Keeps track of your most used keywords, just for fun!",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-keywordfrequency-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-keywordfrequency-plugin",
+      "supportsDB": true,
       "icon": "./icon.png",
       "id": "logseq-keywordfrequency-plugin",
       "addedAt": 1641389611000
+    },
+    {
+      "title": "Kindle Highlights",
+      "description": "A Logseq plugin for importing notes and highlights from a Kindle device's clippings.txt file.",
+      "author": "benrhughes",
+      "repo": "benrhughes/logseq-plugin-kindle-highlights",
+      "icon": "icon.svg",
+      "theme": false,
+      "id": "logseq-kindle-highlights",
+      "addedAt": 1760520517000
     },
     {
       "title": "Kindle Highlights Import",
@@ -1780,6 +2774,19 @@
       "addedAt": 1632625009000
     },
     {
+      "title": "Logseq Library Display",
+      "description": "Display Logseq DB parent pages on page references.",
+      "author": "rien7",
+      "repo": "rien7/logseq-library-display",
+      "icon": "icon.svg",
+      "theme": false,
+      "effect": false,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-library-display",
+      "addedAt": 1777826532000
+    },
+    {
       "title": "Lilypond",
       "description": "Lilypond integration for logseq",
       "repo": "dot-asterisk-nl/logseq-lilypond",
@@ -1792,11 +2799,21 @@
       "addedAt": 1677705549000
     },
     {
+      "title": "Link Health",
+      "description": "Find broken block references, empty referenced pages and orphan pages in your graph, with a health score and a saved report page.",
+      "author": "JUDESTRAHM",
+      "repo": "JUDESTRAHM/logseq-link-health",
+      "icon": "icon.png",
+      "id": "logseq-link-health",
+      "addedAt": 1795728219000
+    },
+    {
       "title": "Link Preview",
       "description": "Show basic link information for external links in Logseq.",
       "author": "pengx17",
       "repo": "pengx17/logseq-plugin-link-preview",
       "effect": true,
+      "supportsDB": true,
       "id": "logseq-link-preview",
       "addedAt": 1631021584000
     },
@@ -1841,6 +2858,51 @@
       "addedAt": 1692713055000
     },
     {
+      "title": "Tennis Capture",
+      "description": "Capture tennis into your notes — today's fixtures, recent results, player rankings, and one-shot live-score snapshots from the Live Tennis API.",
+      "author": "Live Tennis API",
+      "repo": "livetennisapi/logseq-live-tennis",
+      "icon": "./logo.svg",
+      "supportsDB": true,
+      "id": "logseq-live-tennis",
+      "addedAt": 1786899626000
+    },
+    {
+      "title": "Live Photos Plugin",
+      "description": "Add live photos support to Logseq with enhanced media handling and interactive features.",
+      "author": "zhaochunqi",
+      "repo": "zhaochunqi/logseq-livephotos-plugin",
+      "icon": "./logo.svg",
+      "effect": true,
+      "sponsors": [],
+      "supportsDB": true,
+      "supportsDBOnly": false,
+      "id": "logseq-livephotos-plugin",
+      "addedAt": 1768838499000
+    },
+    {
+      "title": "Logseq LLM",
+      "description": "Plugin that connects LLM with OpenAI compatible API to Logseq",
+      "author": "Eugene Kamenev",
+      "repo": "eugene-kamenev/logseq-llm-plugin",
+      "icon": "icon.png",
+      "supportsDB": true,
+      "id": "logseq-llm",
+      "addedAt": 1775831513000
+    },
+    {
+      "title": "Local History",
+      "description": "Track page changes in Logseq with local version history, diff view, and revert",
+      "author": "albilu",
+      "repo": "albilu/logseq-local-history",
+      "icon": "./icon.png",
+      "theme": false,
+      "web": false,
+      "effect": false,
+      "id": "logseq-local-history",
+      "addedAt": 1780999587000
+    },
+    {
       "title": "Local Telegram Bot",
       "description": "A local Telegram bot that can handle messages from and share notes with specific Telegram users",
       "author": "LelouchHe",
@@ -1854,9 +2916,10 @@
       "title": "logseq-localassets-plugin",
       "name": "logseq-localassets-plugin",
       "description": "Simple plugin to easily insert local assets (e.g. images, PDFs, audio and video files) without the need to specify the path.",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-localassets-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-localassets-plugin",
       "icon": "./icon.svg",
+      "supportsDB": true,
       "effect": true,
       "id": "logseq-localassets-plugin",
       "addedAt": 1641044165000
@@ -1896,6 +2959,21 @@
       "addedAt": 1716844009000
     },
     {
+      "title": "Logbook Timeline",
+      "description": "Visualize the logbook of the current page in the sidebar.",
+      "author": "soler1212",
+      "repo": "devonthesofa/logseq-logbook-timeline",
+      "icon": "./icon.png",
+      "theme": false,
+      "sponsors": [],
+      "web": false,
+      "effect": false,
+      "supportsDB": false,
+      "supportsDBOnly": false,
+      "id": "logseq-logbook-timeline",
+      "addedAt": 1780588816000
+    },
+    {
       "title": "Long Form",
       "description": "A long form editing experience for Logseq.",
       "author": "sethyuan",
@@ -1907,6 +2985,16 @@
       "effect": true,
       "id": "logseq-long-form",
       "addedAt": 1678604497000
+    },
+    {
+      "title": "Long Form Plugin",
+      "description": "A rebuilt long-form writing experience for Logseq with direct switching between outline, long form, and indented long form modes.",
+      "author": "zzhixin",
+      "repo": "zzhixin/logseq-long-form-plugin",
+      "icon": "./icon.svg",
+      "effect": true,
+      "id": "logseq-long-form-plugin",
+      "addedAt": 1778324977000
     },
     {
       "title": "Luma",
@@ -1948,6 +3036,19 @@
       "addedAt": 1722879930000
     },
     {
+      "title": "logseq-maps-plugin",
+      "name": "logseq-maps-plugin",
+      "description": "This plugin lets you create a map and plot a marker on a specific spot.",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-maps-plugin",
+      "icon": "./icon.svg",
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "effect": true,
+      "id": "logseq-maps-plugin",
+      "addedAt": 1642346622000
+    },
+    {
       "title": "Markmap",
       "description": "Mind map support based on markmap library.",
       "author": "vipzhicheng",
@@ -1956,6 +3057,7 @@
       "sponsors": [
         "https://www.buymeacoffee.com/vipzhicheng"
       ],
+      "supportsDB": true,
       "id": "logseq-mark-map",
       "addedAt": 1630664401000
     },
@@ -1965,8 +3067,22 @@
       "author": "haydenull",
       "repo": "haydenull/logseq-plugin-markdown-table",
       "icon": "icon.png",
+      "supportsDB": false,
       "id": "logseq-markdown-table",
       "addedAt": 1634897315000
+    },
+    {
+      "title": "Logseq Markdown URL Copy Plugin",
+      "description": "Copy the Logseq page URL as a Markdown link.",
+      "author": "Hidekazu Kubota",
+      "repo": "sosuisen/logseq-markdown-url-copy-plugin",
+      "icon": "./icon.png",
+      "effect": true,
+      "sponsors": [
+        "https://www.buymeacoffee.com/hidekaz"
+      ],
+      "id": "logseq-markdown-url-copy-plugin",
+      "addedAt": 1756544563000
     },
     {
       "title": "Marks (pointers to pages)",
@@ -2020,6 +3136,19 @@
       "addedAt": 1650667009000
     },
     {
+      "title": "logseq-mediatimestamp-plugin",
+      "name": "logseq-mediatimestamp-plugin",
+      "description": "Inserts timestamps for locally uploaded videos.",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-mediatimestamp-plugin",
+      "icon": "./icon.svg",
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-mediatimestamp-plugin",
+      "addedAt": 1768623551000
+    },
+    {
       "title": "Memos Sync",
       "description": "Sync content from Memos to Logseq",
       "author": "EINDEX",
@@ -2027,6 +3156,17 @@
       "icon": "./logo.webp",
       "id": "logseq-memos-sync",
       "addedAt": 1669879327000
+    },
+    {
+      "title": "Memos Sync (DB)",
+      "description": "Sync notes between Logseq and Memos, the self-hosted memo hub. For Logseq 2.0.1+ database graphs.",
+      "author": "yanfosec",
+      "repo": "yanfosec/logseq-memos-sync-db",
+      "icon": "logo.webp",
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-memos-sync-db",
+      "addedAt": 1785500731000
     },
     {
       "title": "Merge Nested Blocks Into One",
@@ -2042,9 +3182,11 @@
       "title": "logseq-mergepages-plugin",
       "name": "logseq-mergepages-plugin",
       "description": "Simple plugin to help merge pages.",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-mergepages-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-mergepages-plugin",
       "icon": "./icon.svg",
+      "supportsDB": true,
+      "supportsDBOnly": true,
       "id": "logseq-mergepages-plugin",
       "addedAt": 1639916353000
     },
@@ -2056,6 +3198,8 @@
       "repo": "benjypng/logseq-mermaid-plugin",
       "icon": "./icon.svg",
       "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
       "id": "logseq-mermaid-plugin",
       "addedAt": 1644721606000
     },
@@ -2120,6 +3264,7 @@
         "https://buymeacoffee.com/baiyp"
       ],
       "effect": true,
+      "supportsDB": true,
       "id": "logseq-mind-map",
       "addedAt": 1728662827000
     },
@@ -2172,8 +3317,22 @@
         "https://www.buymeacoffee.com/vipzhicheng"
       ],
       "effect": true,
+      "supportsDB": true,
       "id": "logseq-move-block",
       "addedAt": 1649388185000
+    },
+    {
+      "title": "Move Block",
+      "description": "Move blocks to any page or journal with slash commands, shortcuts, or context menu. For Logseq DB graphs.",
+      "author": "Joemnewton",
+      "repo": "Joemnewton/logseq-move-block-db",
+      "icon": "icon.svg",
+      "theme": false,
+      "effect": false,
+      "supportsDB": true,
+      "sponsors": [],
+      "id": "logseq-move-block-db",
+      "addedAt": 1773063265000
     },
     {
       "title": "Movies",
@@ -2183,6 +3342,18 @@
       "effect": true,
       "id": "logseq-movies",
       "addedAt": 1659213260000
+    },
+    {
+      "title": "Movoa AI Video Generator",
+      "description": "Generate AI video clips with synchronized sound from any Logseq block via Movoa (movoa.ai).",
+      "author": "Movoa",
+      "repo": "sonyadennisubno4-oss/logseq-movoa-video",
+      "icon": "./icon.png",
+      "sponsors": [
+        "https://movoa.ai/"
+      ],
+      "id": "logseq-movoa-video",
+      "addedAt": 1795498772000
     },
     {
       "title": "Music Notation",
@@ -2207,14 +3378,61 @@
       "addedAt": 1646146688000
     },
     {
+      "title": "logseq-navigator-plugin",
+      "name": "logseq-navigator-plugin",
+      "description": "A three-pane note navigator that replaces the underused native left sidebar in Logseq DB graphs.",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-navigator-plugin",
+      "icon": "./icon.svg",
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-navigator-plugin",
+      "addedAt": 1781882348000
+    },
+    {
       "title": "NEON theme",
-      "description": "v0.5 - Neon inspired Theme for logseq.",
-      "author": "solariz",
-      "repo": "solariz/logseq-neon-theme",
+      "description": "Neon inspired Theme for logseq.",
+      "author": "vindolin",
+      "repo": "vindolin/logseq-neon-theme",
       "icon": "logo.jpg",
       "theme": true,
       "id": "logseq-neon-theme",
       "addedAt": 1650551080000
+    },
+    {
+      "title": "Night Owl Theme",
+      "description": "Logseq theme inspired by Sarah Drasner's Night Owl theme for VS Code.",
+      "author": "Pavol Pidanič",
+      "repo": "PaulNoth/logseq-night-owl-theme",
+      "icon": "icon-night-owl.png",
+      "theme": true,
+      "supportsDB": true,
+      "id": "logseq-night-owl-theme",
+      "addedAt": 1770491302000
+    },
+    {
+      "title": "nodeBook",
+      "description": "CNL knowledge graphs from ```nodeBook fences: interactive concept maps, morphs, inference, containment view, and Petri-net token simulation.",
+      "repo": "gnowgi/logseq-nodebook",
+      "author": "gnowgi",
+      "icon": "icon.png",
+      "supportsDB": true,
+      "effect": true,
+      "sponsors": [],
+      "id": "logseq-nodebook",
+      "addedAt": 1786107866000
+    },
+    {
+      "title": "logseq-nodebuddy-plugin",
+      "name": "logseq-nodebuddy-plugin",
+      "description": "Your AI NodeBuddy, right inside your graph. Supports cloud and local models.",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-nodebuddy-plugin",
+      "icon": "./icon.svg",
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-nodebuddy-plugin",
+      "addedAt": 1768016038000
     },
     {
       "title": "Nostr sync",
@@ -2254,6 +3472,17 @@
       "addedAt": 1674833788000
     },
     {
+      "title": "One Dark Pro",
+      "description": "A Logseq theme inspired by One Dark Pro.",
+      "author": "chempeng",
+      "repo": "chempeng/logseq-one-dark-theme",
+      "icon": "icon.svg",
+      "theme": true,
+      "effect": false,
+      "id": "logseq-one-dark-theme",
+      "addedAt": 1790691294000
+    },
+    {
       "title": "One Theme",
       "description": "A clean theme inspired by One Dark Pro.",
       "repo": "femto-code/logseq-one-theme",
@@ -2262,6 +3491,30 @@
       "theme": true,
       "id": "logseq-one-theme",
       "addedAt": 1703001198000
+    },
+    {
+      "title": "Ontology Schema Builder",
+      "description": "Build classes and properties for your DB graph from ready-made Schema.org roles such as CRM or Project Management, trim them, and import the result with Logseq's EDN importer.",
+      "author": "C0ntr0lledCha0s",
+      "repo": "C0ntr0lledCha0s/logseq-ontology-sync-plugin",
+      "icon": "icon.svg",
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-ontology-sync",
+      "addedAt": 1793958998000
+    },
+    {
+      "title": "Open File Location",
+      "description": "Ctrl+Click a local asset link to reveal and select it in the system file explorer.",
+      "author": "albilu",
+      "repo": "albilu/logseq-open-file-location",
+      "theme": false,
+      "web": false,
+      "effect": true,
+      "supportsDB": false,
+      "supportsDBOnly": false,
+      "id": "logseq-open-file-location",
+      "addedAt": 1779654164000
     },
     {
       "title": "Open Logseq Files in VS Code",
@@ -2312,15 +3565,14 @@
       "addedAt": 1651538289000
     },
     {
-      "title": "logseq-osmmaps-plugin",
-      "name": "logseq-osmmaps-plugin",
-      "description": "This plugin lets you create a map and plot a marker on a specific spot.",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-osmmaps-plugin",
-      "icon": "./icon.svg",
-      "effect": true,
-      "id": "logseq-osmmaps-plugin",
-      "addedAt": 1642346622000
+      "title": "Orphan Cleaner",
+      "description": "Automatically remove orphaned pages from Logseq with a keyboard shortcut and toolbar button",
+      "author": "geirsagberg",
+      "repo": "geirsagberg/logseq-plugin-orphan-cleaner",
+      "icon": "./icon.png",
+      "theme": false,
+      "id": "logseq-orphan-cleaner",
+      "addedAt": 1762277561000
     },
     {
       "title": "Oxford Blue Theme",
@@ -2353,6 +3605,19 @@
       "addedAt": 1724677517000
     },
     {
+      "title": "Page Linker",
+      "description": "Automatically links mentions of existing pages after editing a block.",
+      "author": "Kodai Nakamura",
+      "repo": "kdnk/logseq-page-linker",
+      "icon": "icon.png",
+      "theme": false,
+      "effect": false,
+      "sponsors": [],
+      "supportsDB": true,
+      "id": "logseq-page-linker",
+      "addedAt": 1793115454000
+    },
+    {
       "title": "Page-tags and Hierarchy (Page UI)",
       "description": "Split page title hierarchy as links / Page view UI for page-tags and hierarchy",
       "author": "YU000jp",
@@ -2373,9 +3638,21 @@
       "author": "benjypng",
       "repo": "benjypng/logseq-pandoc-plugin",
       "icon": "./icon.svg",
+      "supportsDB": true,
       "effect": true,
       "id": "logseq-pandoc-plugin",
       "addedAt": 1724502937000
+    },
+    {
+      "title": "Logseq Panes Mode",
+      "description": "A tiling window manager for Logseq's right sidebar",
+      "author": "Satoriq",
+      "repo": "Satoriq/logseq-panes-mode",
+      "icon": "./logo.svg",
+      "effect": true,
+      "supportsDB": true,
+      "id": "logseq-panes-mode",
+      "addedAt": 1775571088000
     },
     {
       "title": "Logseq Pangu",
@@ -2410,14 +3687,46 @@
       "addedAt": 1635018588000
     },
     {
+      "title": "PARA Pages",
+      "description": "Create Markdown pages in configurable PARA directories and insert page links from a Logseq slash command.",
+      "author": "bossm0n5t3r",
+      "repo": "bossm0n5t3r/logseq-para-pages",
+      "icon": "icon.svg",
+      "effect": true,
+      "supportsDB": false,
+      "id": "logseq-para-pages",
+      "addedAt": 1789743660000
+    },
+    {
+      "title": "Parent Breadcrumb",
+      "description": "Easy access breadcrumb added to hierarchical pages linking to their parent",
+      "author": "robbiep",
+      "repo": "robbiep/logseq-parent-breadcrumb",
+      "icon": "icon.png",
+      "effect": true,
+      "id": "logseq-parent-breadcrumb",
+      "addedAt": 1763670833000
+    },
+    {
       "title": "logseq-parsecsv-plugin",
       "name": "logseq-parsecsv-plugin",
       "description": "Easily upload a CSV file and convert it into a table in Logseq!",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-parsecsv-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-parsecsv-plugin",
       "icon": "./icon.svg",
+      "supportsDB": true,
       "id": "logseq-parsecsv-plugin",
       "addedAt": 1646395235000
+    },
+    {
+      "title": "Paste It",
+      "description": "Formatted paste with cleansing options",
+      "author": "peppydays",
+      "repo": "peppydays/logseq-paste-it",
+      "icon": "icon.png",
+      "effect": true,
+      "id": "logseq-paste-it",
+      "addedAt": 1756611869000
     },
     {
       "title": "Paste More",
@@ -2426,6 +3735,7 @@
       "repo": "usoonees/logseq-plugin-paste-more",
       "icon": "./icon.png",
       "effect": true,
+      "supportsDB": true,
       "id": "logseq-paste-more",
       "addedAt": 1651943131000
     },
@@ -2439,6 +3749,7 @@
         "https://www.buymeacoffee.com/sawhney17"
       ],
       "effect": true,
+      "supportsDB": true,
       "id": "logseq-pdf-export-plugin",
       "addedAt": 1648012252000
     },
@@ -2479,6 +3790,46 @@
       "addedAt": 1651909596000
     },
     {
+      "title": "logseq-pdf-translator",
+      "description": "A PDF mouse hover translator.",
+      "author": "ZYJ-3721",
+      "repo": "ZYJ-3721/logseq-pdf-translator",
+      "icon": "./icon.png",
+      "effect": true,
+      "supportsDB": true,
+      "id": "logseq-pdf-translator",
+      "addedAt": 1772530699000
+    },
+    {
+      "title": "PeaceMind Theme",
+      "description": "😌 A calming, minimalist Logseq theme with 7 peaceful color palettes.",
+      "author": "phenrique-coder",
+      "repo": "phenrique-coder/logseq-peacemind-theme",
+      "icon": "icon.svg",
+      "theme": true,
+      "sponsors": [
+        "https://buymeacoffee.com/phenrique.coder"
+      ],
+      "effect": true,
+      "web": true,
+      "id": "logseq-peacemind-theme",
+      "addedAt": 1774090691000
+    },
+    {
+      "title": "Pele (Mermaid Renderer)",
+      "description": "Blazing fast Mermaid diagram renderer powered by Pele.",
+      "author": "b-yp",
+      "repo": "b-yp/logseq-pele",
+      "icon": "icon.svg",
+      "effect": true,
+      "supportsDB": true,
+      "sponsors": [
+        "https://buymeacoffee.com/baiyp"
+      ],
+      "id": "logseq-pele",
+      "addedAt": 1792401163000
+    },
+    {
       "title": "Pen",
       "description": "Add a pen mode to Logseq",
       "author": "vipzhicheng",
@@ -2489,6 +3840,20 @@
       ],
       "id": "logseq-pen",
       "addedAt": 1664278121000
+    },
+    {
+      "title": "Persistent Blocks",
+      "description": "Display ongoing tagged blocks in today's Journal using an inclusive Scheduled/Deadline window, with native nested-block folding.",
+      "author": "lmy138",
+      "repo": "lmy138/logseq-persistent-blocks",
+      "icon": "icon.svg",
+      "theme": false,
+      "web": false,
+      "effect": false,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-persistent-blocks",
+      "addedAt": 1788315224000
     },
     {
       "title": "phonetonote logseq client",
@@ -2518,6 +3883,18 @@
       "effect": true,
       "id": "logseq-pinyin-match-tags",
       "addedAt": 1687660505000
+    },
+    {
+      "title": "Planner",
+      "description": "Timeline, Calendar, Agenda, Kanban and Matrix views over any tag in a Logseq DB graph",
+      "author": "Danzu",
+      "repo": "hdansou/logseq-planner",
+      "icon": "icon.svg",
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-planner",
+      "addedAt": 1791751092000
     },
     {
       "title": "logseq-plantuml-plugin",
@@ -2614,6 +3991,19 @@
       "theme": false,
       "id": "logseq-plugin-better-tasks",
       "addedAt": 1688305677000
+    },
+    {
+      "title": "Logseq Plugin Bidi",
+      "description": "Bidirectional text and RTL block layout support for Logseq.",
+      "author": "yshalsager",
+      "repo": "yshalsager/logseq-plugin-bidi",
+      "icon": "./icon.png",
+      "theme": false,
+      "web": true,
+      "effect": false,
+      "supportsDB": true,
+      "id": "logseq-plugin-bidi",
+      "addedAt": 1777097236000
     },
     {
       "title": "New Line Shortcut",
@@ -2723,6 +4113,27 @@
       "addedAt": 1669805457000
     },
     {
+      "title": "DeepL Translator",
+      "description": "Translate block text using DeepL API.",
+      "author": "Nillorian",
+      "repo": "Nillorian/logseq-plugin-deepl-translate",
+      "icon": "logo.png",
+      "effect": true,
+      "id": "logseq-plugin-deepl-translate",
+      "addedAt": 1765397186000
+    },
+    {
+      "title": "DeepSeek Assistant",
+      "description": "Run DeepSeek models from Logseq slash commands: summarize, polish, rewrite, explain, brainstorm and fact-check a block without leaving your notes.",
+      "author": "victos",
+      "repo": "victos/logseq-plugin-ds",
+      "icon": "./logo.svg",
+      "effect": true,
+      "supportsDB": true,
+      "id": "logseq-plugin-deepseek-assistant",
+      "addedAt": 1789454108000
+    },
+    {
       "title": "Default Page Template / Footprint",
       "description": "Automatically apply a page template / Property the date and time the page was last opened",
       "author": "YU000jp",
@@ -2789,6 +4200,30 @@
       "addedAt": 1688009639000
     },
     {
+      "title": "Flexible date format",
+      "description": "Localize date format. Or switch to style of the selected format.",
+      "author": "YU000jp",
+      "repo": "YU000jp/logseq-plugin-flex-date-format",
+      "icon": "./icon.png",
+      "sponsors": [
+        "https://www.buymeacoffee.com/yu000japan"
+      ],
+      "effect": true,
+      "supportsDB": true,
+      "id": "logseq-plugin-flex-date-format",
+      "addedAt": 1692748519000
+    },
+    {
+      "title": "FluentDoc",
+      "description": "Fluent document mode, floating formatting toolbar, seamless rich-text copy, and smart task list for Logseq.",
+      "author": "atjjme",
+      "repo": "atjjme/logseq-plugin-fluent-doc",
+      "icon": "icon.svg",
+      "effect": true,
+      "id": "logseq-plugin-fluent-doc",
+      "addedAt": 1789614850000
+    },
+    {
       "title": "Logseq Misskey Plugin",
       "description": "LogseqからMisskeyにノートを投稿したりLogseqにMisskeyのノートを埋め込めるようになります",
       "author": "minimarimo3",
@@ -2797,6 +4232,17 @@
       "effect": true,
       "id": "logseq-plugin-for-misskey",
       "addedAt": 1705513365000
+    },
+    {
+      "title": "Git Forge Watcher",
+      "description": "View the status of GitHub repos, issues, pull requests from a block.",
+      "author": "VictorVow",
+      "repo": "VictorVow/logseq-plugin-git-forge-watcher",
+      "icon": "logo.png",
+      "theme": false,
+      "effect": false,
+      "id": "logseq-plugin-git-forge-watcher",
+      "addedAt": 1790505732000
     },
     {
       "title": "Github File Getter",
@@ -2821,14 +4267,35 @@
       "addedAt": 1717328355000
     },
     {
+      "title": "logseq-gpt",
+      "description": "A plugin for AI-assisted note taking in Logseq using OpenAI's API. Supports all OpenAI API standard generation models including GPT-3.5, GPT-4, and other compatible models.",
+      "author": "EFate",
+      "repo": "EFate/logseq-plugin-gpt-openai-standard",
+      "icon": "./icon.png",
+      "effect": true,
+      "id": "logseq-plugin-gpt-openai-standard",
+      "addedAt": 1761903366000
+    },
+    {
       "title": "GPT-3 OpenAI",
       "description": "AI assisted notetaking plugin with OpenAI GPT-3 API to summarize and generate text.",
       "author": "Brian Sunter",
       "repo": "briansunter/logseq-plugin-gpt3-openai",
       "icon": "./icon.png",
       "effect": true,
+      "supportsDB": true,
       "id": "logseq-plugin-gpt3-openai",
       "addedAt": 1654399953000
+    },
+    {
+      "title": "Graph Inertia",
+      "description": "A living, force-simulated knowledge graph for Logseq — with momentum dragging, pop-out springs, radial shockwaves and time-travel growth. Replaces the built-in graph view.",
+      "author": "white66-7",
+      "repo": "white66-7/Graph-Fluid-Spring",
+      "icon": "./icon.svg",
+      "effect": true,
+      "id": "logseq-plugin-graph-fluid-spring",
+      "addedAt": 1789538211636
     },
     {
       "title": "Harper-ls Plugin",
@@ -2849,6 +4316,7 @@
       "sponsors": [
         "https://www.buymeacoffee.com/vipzhicheng"
       ],
+      "supportsDB": true,
       "id": "logseq-plugin-heading-level-shortcuts",
       "addedAt": 1639976862000
     },
@@ -2922,17 +4390,15 @@
       "addedAt": 1692447938000
     },
     {
-      "title": "Flexible date format",
-      "description": "Localize date format. Or switch to style of the selected format.",
-      "author": "YU000jp",
-      "repo": "YU000jp/logseq-plugin-flex-date-format",
-      "icon": "./icon.png",
-      "sponsors": [
-        "https://www.buymeacoffee.com/yu000japan"
-      ],
-      "effect": true,
-      "id": "logseq-plugin-legacy-date-format copy",
-      "addedAt": 1692759682886
+      "title": "LinSeq",
+      "description": "Linear integration for Logseq — link issues, post comments, track sprints from your journal.",
+      "author": "Maxim Khomiakov",
+      "repo": "pihalf/linseq",
+      "icon": "logo.png",
+      "theme": false,
+      "effect": false,
+      "id": "logseq-plugin-linear",
+      "addedAt": 1776249481000
     },
     {
       "title": "Logging Search",
@@ -2985,6 +4451,19 @@
       "effect": true,
       "id": "logseq-plugin-multiple-assets",
       "addedAt": 1687855542548
+    },
+    {
+      "title": "New Tags",
+      "description": "Tags pane with search, drag-sort, expand/collapse, dark mode.",
+      "author": "jlhulclq",
+      "repo": "jlhulclq/logseq-plugin-new-tags",
+      "icon": "logo.svg",
+      "theme": false,
+      "sponsors": [],
+      "web": false,
+      "effect": false,
+      "id": "logseq-plugin-new-tags",
+      "addedAt": 1757872044000
     },
     {
       "title": "Noisy",
@@ -3053,6 +4532,15 @@
       "addedAt": 1670330949000
     },
     {
+      "title": "Paperless-ngx Links",
+      "description": "Insert links to paperless-ngx saved views and documents from Logseq.",
+      "author": "Dennis Waldherr",
+      "repo": "Bytekeeper/logseq-paperless",
+      "icon": "./logo.svg",
+      "id": "logseq-plugin-paperless",
+      "addedAt": 1786254683000
+    },
+    {
       "title": "Logseq Query Chart",
       "description": "a plugin that create a chart according to advanced query",
       "author": "miki0w0",
@@ -3111,6 +4599,32 @@
       "addedAt": 1685515840000
     },
     {
+      "title": "Remember My Block",
+      "description": "Plugin that remembers the block where you left off. When you reopen a page, it scrolls back to your last block — ready to edit or just to read. Supports edit and view modes.",
+      "author": "Pavol Pidanič",
+      "repo": "PaulNoth/logseq-remember-my-block",
+      "icon": "icon.svg",
+      "theme": false,
+      "effect": true,
+      "supportsDB": true,
+      "id": "logseq-plugin-remember-my-block",
+      "addedAt": 1778939923000
+    },
+    {
+      "title": "Repo Log",
+      "description": "Control panel for a Logseq OG file graph. Settings and buttons call a local Repo Log engine; does not fork Logseq.",
+      "author": "Repo Log",
+      "repo": "MLEDss/repo-log",
+      "icon": "icon.png",
+      "theme": false,
+      "web": false,
+      "effect": false,
+      "supportsDB": false,
+      "supportsDBOnly": false,
+      "id": "logseq-plugin-repo-log",
+      "addedAt": 1789314039000
+    },
+    {
       "title": "Run JS",
       "description": "Run arbitrary javascript and show output on a page",
       "author": "meain",
@@ -3122,6 +4636,19 @@
       "effect": true,
       "id": "logseq-plugin-runjs",
       "addedAt": 1697259873000
+    },
+    {
+      "title": "Semantic Search",
+      "description": "Search your Logseq notes by meaning, not just keywords",
+      "author": "Tim Waugh",
+      "repo": "twaugh/logseq-plugin-semantic-search",
+      "icon": "icon.png",
+      "sponsors": [
+        "https://buymeacoffee.com/twaugh"
+      ],
+      "supportsDB": false,
+      "id": "logseq-plugin-semantic-search",
+      "addedAt": 1772818053000
     },
     {
       "title": "Short Namespaces",
@@ -3189,6 +4716,17 @@
       "addedAt": 1704241523000
     },
     {
+      "title": "Tag Tree",
+      "description": "Hierarchical tags with inline a/b/#c syntax: tree panel, AND/OR/NOT filtering, usage browser, rename/move/merge, legacy #a/b/c migration.",
+      "author": "xiantiao",
+      "repo": "xiantiao/logseq-plugin-tag-tree",
+      "icon": "https://raw.githubusercontent.com/xiantiao/logseq-plugin-tag-tree/main/logo.svg",
+      "theme": false,
+      "effect": false,
+      "id": "logseq-plugin-tag-tree",
+      "addedAt": 1790950363000
+    },
+    {
       "title": "Task completion",
       "description": "Plugin enables adding 'completed: <today's date>' property to task upon checking. See README for report generation query.",
       "author": "Dmitrii Dushkin (https://github.com/DimitryDushkin)",
@@ -3212,6 +4750,28 @@
       "addedAt": 1748167363000
     },
     {
+      "title": "Task Unschedule",
+      "description": "Automatically removes SCHEDULED property when to-do items are marked as complete",
+      "author": "Tim Waugh",
+      "repo": "twaugh/logseq-plugin-task-unschedule",
+      "icon": "icon.png",
+      "sponsors": [
+        "https://buymeacoffee.com/twaugh"
+      ],
+      "supportsDB": false,
+      "id": "logseq-plugin-task-unschedule",
+      "addedAt": 1772791317000
+    },
+    {
+      "title": "TelepathyQR",
+      "description": "Export a Logseq page or a single bullet as a (sequence) of QR code(s) and scan it with another device. No cloud, no app, just seemingly telepathic transmission with light 📱📷⚡",
+      "author": "TobiObeck",
+      "repo": "TobiObeck/logseq-plugin-telepathy-qr",
+      "icon": "icon.svg",
+      "id": "logseq-plugin-telepathy-qr",
+      "addedAt": 1793824365000
+    },
+    {
       "title": "Template Block from Toolbar",
       "description": "Make Logseq templates easier to use.",
       "author": "YU000jp",
@@ -3223,6 +4783,21 @@
       "effect": true,
       "id": "logseq-plugin-template-block-from-toolbar",
       "addedAt": 1722037148000
+    },
+    {
+      "title": "That Day inserter",
+      "description": "Add date labels to daily journal calendar blocks in Logseq.",
+      "author": "lingkuma",
+      "repo": "lingkuma/losgeq-plugin-thatday",
+      "icon": "icon.png",
+      "theme": false,
+      "sponsors": [],
+      "web": false,
+      "effect": false,
+      "supportsDB": false,
+      "supportsDBOnly": false,
+      "id": "logseq-plugin-thatday",
+      "addedAt": 1779622027000
     },
     {
       "title": "Logseq TickTick Sync",
@@ -3302,6 +4877,42 @@
       "addedAt": 1682978544000
     },
     {
+      "title": "Text Wrapper Plus",
+      "description": "Wrap selected text with page refs, cloze, formatting, colored highlights, and colored text from a compact toolbar.",
+      "author": "Hugh-Afterlight",
+      "repo": "Hugh-Afterlight/logseq-plugin-wrap",
+      "icon": "./icon.png",
+      "effect": true,
+      "id": "logseq-plugin-wrap-plus",
+      "addedAt": 1777472406000
+    },
+    {
+      "title": "Zetlify",
+      "description": "Turn a block and its children into a timestamp-named page and embed it in place.",
+      "author": "rvalledorjr",
+      "repo": "rvalledorjr/logseq-plugin-zetlify",
+      "icon": "icon.png",
+      "id": "logseq-plugin-zetlify",
+      "addedAt": 1785241755000
+    },
+    {
+      "title": "Plus Minus Next",
+      "description": "A three-column Plus / Minus / Next reflection board for Logseq",
+      "author": "wiegi",
+      "repo": "wiegi/logseq-plus-minus-next",
+      "icon": "icon.svg",
+      "theme": false,
+      "sponsors": [
+        "https://www.buymeacoffee.com/wiegi"
+      ],
+      "web": false,
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": false,
+      "id": "logseq-plus-minus-next",
+      "addedAt": 1785061188000
+    },
+    {
       "title": "Logseq PolyRhythmic",
       "description": "Hugo-PolyRhythmic and Material Design theme for Logseq.",
       "author": "Wonyoung Jang",
@@ -3311,6 +4922,17 @@
       "sponsors": [],
       "id": "logseq-polyrhythmic",
       "addedAt": 1742587274000
+    },
+    {
+      "title": "Pomodoro Task Tracker",
+      "description": "A pomodoro timer and task tracker in one plugin.",
+      "author": "Satoriq",
+      "repo": "Satoriq/logseq-pomodoro-task-tracker",
+      "icon": "./icon.svg",
+      "effect": true,
+      "supportsDBOnly": true,
+      "id": "logseq-pomodoro-task-tracker",
+      "addedAt": 1777222485000
     },
     {
       "title": "logseq-pomodoro-technique",
@@ -3330,6 +4952,7 @@
       "sponsors": [
         "https://www.buymeacoffee.com/sawhney17"
       ],
+      "supportsDB": true,
       "id": "logseq-pomodoro-timer",
       "addedAt": 1648457268000
     },
@@ -3337,8 +4960,8 @@
       "title": "logseq-power-plugin",
       "name": "logseq-power-plugin",
       "description": "Nonsense plugin to activate `power mode` in Logseq. Keep typing if not the combo chain breaks. But if you don't stop to think, you will be rewarded by the Norse God, Thor.",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-power-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-power-plugin",
       "icon": "./icon.svg",
       "effect": true,
       "id": "logseq-power-plugin",
@@ -3348,8 +4971,9 @@
       "title": "logseq-powerblocks-plugin",
       "name": "logseq-powerblocks-plugin",
       "description": "Create regular or button templates by simply tagging a block, and use them together to create powerful templates.",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-powerblocks-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-powerblocks-plugin",
+      "supportsDB": true,
       "icon": "./icon.svg",
       "id": "logseq-powerblocks-plugin",
       "addedAt": 1676894072000
@@ -3358,12 +4982,22 @@
       "title": "logseq-powertags-plugin",
       "name": "logseq-powertags-plugin",
       "description": "Designate selected tags as power tags, and see them auto-create properties are you use them!a",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-powertags-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-powertags-plugin",
       "icon": "./icon.svg",
+      "supportsDB": false,
       "effect": true,
       "id": "logseq-powertags-plugin",
       "addedAt": 1671120490000
+    },
+    {
+      "title": "Presenter",
+      "description": "Presentation creation from, notes",
+      "author": "bdbotond",
+      "repo": "bdbotond/logseq_presentation",
+      "icon": "icon.png",
+      "id": "logseq-presenter",
+      "addedAt": 1795586991615
     },
     {
       "title": "logseq-pretty-html-export",
@@ -3376,6 +5010,17 @@
       "addedAt": 1719409803000
     },
     {
+      "title": "Pretty Links",
+      "description": "Replaces bare URLs with [title](url) markdown links, cleans up fetched titles with user-defined regex rules, and renders favicons next to external links.",
+      "repo": "overflowy/logseq-pretty-links",
+      "author": "overflowy",
+      "icon": "icon.png",
+      "effect": true,
+      "supportsDB": true,
+      "id": "logseq-pretty-links",
+      "addedAt": 1786103050000
+    },
+    {
       "title": "Logseq preview footnote",
       "description": "Float preview logseq footnote",
       "author": "b-yp",
@@ -3384,6 +5029,32 @@
       "effect": true,
       "id": "logseq-preview-footnote",
       "addedAt": 1697973672000
+    },
+    {
+      "title": "Preview Mode Toggle",
+      "description": "Toggle preview mode for blocks and pages in Logseq, allowing distraction-free reading experience",
+      "author": "zippermonkey",
+      "repo": "zippermonkey/logseq-preview-mode",
+      "icon": "./icon.png",
+      "theme": false,
+      "sponsors": [],
+      "web": false,
+      "effect": true,
+      "id": "logseq-preview-mode",
+      "addedAt": 1759286714000
+    },
+    {
+      "title": "Logseq Priority Sorter",
+      "description": "Assign A/B/C priorities to blocks and sort them accordingly",
+      "author": "Koshiro K (@koshirok096)",
+      "repo": "koshirok096/logseq-priority-sorter-plugin",
+      "icon": "icon.png",
+      "theme": false,
+      "web": false,
+      "effect": false,
+      "supportsDB": false,
+      "id": "logseq-priority-sorter-plugin",
+      "addedAt": 1753947897000
     },
     {
       "title": "logseq-privacy-mode",
@@ -3398,6 +5069,18 @@
       "addedAt": 1696924122000
     },
     {
+      "title": "Progress Bar",
+      "description": "Visualize task completion as segmented progress bars derived from configurable status properties on tagged blocks. Auto-detects query blocks (DSL or custom datascript), updates in real-time via DB.onChanged, and respects light/dark themes.",
+      "author": "Danzu",
+      "repo": "hdansou/logseq-progressbar",
+      "icon": "./icon.svg",
+      "theme": false,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-progressbar",
+      "addedAt": 1777685571000
+    },
+    {
       "title": "logseq-property-visualizer",
       "description": "Visualizing trends in page properties, requires Chart Render and Table render plugin",
       "author": "Aryan Sawhney",
@@ -3410,11 +5093,35 @@
       "addedAt": 1643142701000
     },
     {
+      "title": "Prose Mode",
+      "description": "Focused document-style writing mode for Logseq.",
+      "author": "FelixHuoEZ with Codex",
+      "repo": "FelixHuoEZ/logseq-prose-mode",
+      "icon": "icon.png",
+      "theme": false,
+      "effect": true,
+      "web": false,
+      "supportsDB": false,
+      "id": "logseq-prose-mode",
+      "addedAt": 1774671537000
+    },
+    {
+      "title": "Prune to Page",
+      "description": "Move selected blocks from your journal to a page of your choice, leaving block refs behind so journal provenance is preserved.",
+      "author": "vincent",
+      "repo": "vincentiliano/logseq_prune_to_page",
+      "icon": "./icon.svg",
+      "theme": false,
+      "id": "logseq-prune-to-page",
+      "addedAt": 1777281442000
+    },
+    {
       "title": "logseq-psummarise-plugin",
       "name": "logseq-psummarise-plugin",
       "description": "A progressive summarisation plugin that emulates the workflow found in Tiago Forte's Building a Second Brain",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-psummarise-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-psummarise-plugin",
+      "supportsDB": true,
       "icon": "./icon.svg",
       "id": "logseq-psummarise-plugin",
       "addedAt": 1649602740000
@@ -3428,6 +5135,19 @@
       "theme": true,
       "id": "logseq-quattro-theme",
       "addedAt": 1639596533000
+    },
+    {
+      "title": "Query Builder",
+      "description": "Build Logseq DB queries visually: tags, typed property, date and text filters, live results; insert as a live query node and reopen it to edit",
+      "author": "Danzu",
+      "repo": "hdansou/logseq-query-builder",
+      "icon": "./icon.svg",
+      "theme": false,
+      "web": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-query-builder",
+      "addedAt": 1791770885000
     },
     {
       "title": "logseq-query-builder-plugin",
@@ -3479,8 +5199,9 @@
     {
       "title": "Quick todo",
       "description": "This simple plugin helps you to insert a TODO item on your today's journal page, without navigating to it.",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-quicktodo-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-quicktodo-plugin",
+      "supportsDB": true,
       "icon": "./icon.svg",
       "id": "logseq-quicktodo-plugin",
       "addedAt": 1643357356000
@@ -3504,6 +5225,17 @@
       "addedAt": 1652431122000
     },
     {
+      "title": "Logseq-Raindrop",
+      "description": "integrate raindrop to logseq with tags",
+      "author": "Sterling",
+      "repo": "shangjihao/logseq-raindrop",
+      "icon": "./raindrop.svg",
+      "effect": true,
+      "supportsDB": true,
+      "id": "logseq-raindrop-2",
+      "addedAt": 1775029025000
+    },
+    {
       "title": "Random Block",
       "description": "Random blocks from page, block or tags..",
       "author": "vipzhicheng",
@@ -3521,6 +5253,7 @@
       "author": "tankcool",
       "repo": "tankcool/logseq-random-note",
       "icon": "icon.png",
+      "supportsDB": false,
       "id": "logseq-random-note",
       "addedAt": 1631757107000
     },
@@ -3528,12 +5261,25 @@
       "title": "logseq-randomutils-plugin",
       "name": "logseq-randomutils-plugin",
       "description": "A series of random, small, simple utilities that enhances the Logseq experience.",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-randomutils-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-randomutils-plugin",
       "icon": "./icon.svg",
+      "supportsDB": true,
       "effect": true,
       "id": "logseq-randomutils-plugin",
       "addedAt": 1676894072000
+    },
+    {
+      "title": "WeRead Notes Import",
+      "description": "Preview and import WeChat Reading (WeRead) highlights and reviews into a Logseq Desktop 2.0.2 DB graph using a local macOS helper.",
+      "author": "hzphzp",
+      "repo": "hzphzp/logseq-reading-import",
+      "icon": "icon.svg",
+      "effect": false,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-reading-import",
+      "addedAt": 1794280241000
     },
     {
       "title": "Readwise Official Plugin",
@@ -3542,6 +5288,7 @@
       "repo": "readwiseio/logseq-readwise-official-plugin",
       "icon": "icon.svg",
       "effect": true,
+      "supportsDB": false,
       "id": "logseq-readwise-official-plugin",
       "addedAt": 1656970886000
     },
@@ -3558,11 +5305,22 @@
       "addedAt": 1667741424000
     },
     {
+      "title": "Logseq Recipe",
+      "description": "DB-native recipe cards, serving scaling, and cooking mode for Logseq.",
+      "author": "frogiraffe",
+      "repo": "frogiraffe/logseq-recipe",
+      "icon": "logo.svg",
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-recipe",
+      "addedAt": 1789742477000
+    },
+    {
       "title": "logseq-recipeimporter-plugin",
       "name": "logseq-recipeimporter-plugin",
       "description": "A simple plugin to import recipes directly into Logseq just by using the URL of the recipe!",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-recipeimporter-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-recipeimporter-plugin",
       "icon": "./icon.svg",
       "id": "logseq-recipeimporter-plugin",
       "addedAt": 1647502108000
@@ -3571,11 +5329,23 @@
       "title": "logseq-recurrence-plugin",
       "name": "logseq-recurrence-plugin",
       "description": "This plugin allows you to quickly add recurring blocks based on your desired recurrence. It also allows you to delete inserted recurring blocks as well!",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-recurrence-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-recurrence-plugin",
       "icon": "./icon.svg",
       "id": "logseq-recurrence-plugin",
       "addedAt": 1644510627000
+    },
+    {
+      "title": "Reference Manager",
+      "description": "Reference manager for importing from Zotero locally and from the Web clipper",
+      "author": "Rahul Somani",
+      "repo": "rsomani95/logseq-reference-manager",
+      "icon": "icon.svg",
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-reference-manager",
+      "addedAt": 1779830748000
     },
     {
       "title": "Reference Styles",
@@ -3607,6 +5377,27 @@
       "addedAt": 1709462142000
     },
     {
+      "title": "Related Notes",
+      "description": "Shows semantically related pages in a side panel, using a small local embedding model.",
+      "author": "adri99-net",
+      "repo": "adri99-net/logseq-related-notes",
+      "icon": "icon.svg",
+      "supportsDB": true,
+      "id": "logseq-related-notes",
+      "addedAt": 1793136595000
+    },
+    {
+      "title": "Reminder Notifications (DB)",
+      "description": "Desktop + in-app reminders for scheduled blocks in Logseq Database (DB) graphs. Native OS notifications, multiple warning times, quiet hours, and all-day support.",
+      "author": "Joemnewton",
+      "repo": "Joemnewton/logseq-reminder-notifications-db",
+      "icon": "./icon.svg",
+      "effect": false,
+      "supportsDB": true,
+      "id": "logseq-reminder-notifications-db",
+      "addedAt": 1772831445000
+    },
+    {
       "title": "Remove empty blocks",
       "description": "Added remove empty blocks context menus",
       "author": "Cologler",
@@ -3632,19 +5423,32 @@
       "author": "benjypng",
       "repo": "benjypng/logseq-renamedates-plugin",
       "icon": "./icon.svg",
+      "supportsDB": false,
       "id": "logseq-renamedates-plugin",
       "addedAt": 1721441481000
     },
     {
-      "title": "logseq-richtexteditor-plugin",
-      "name": "logseq-richtexteditor-plugin",
-      "description": "Inserts a rich text editor into your graph for easier editing. Supports printing too.",
-      "author": "benjypng",
-      "repo": "benjypng/logseq-richtexteditor-plugin",
+      "title": "RichTextEditor",
+      "description": "A rich text editor.",
+      "author": "jarray & deepseek",
+      "repo": "jarraytan/logseq-rich-text-editor-plugin",
+      "icon": "icon.svg",
+      "theme": false,
+      "web": true,
+      "supportsDB": false,
+      "id": "logseq-rich-text-editor-plugin",
+      "addedAt": 1769590910000
+    },
+    {
+      "title": "Rip Bullet Points",
+      "description": "Convert Logseq pages to clean markdown by removing bullet points",
+      "author": "Dariusz Parys",
+      "repo": "dariuszparys/logseq-rip-bullet-points",
       "icon": "./icon.svg",
       "effect": true,
-      "id": "logseq-richtexteditor-plugin",
-      "addedAt": 1723890827000
+      "supportsDB": true,
+      "id": "logseq-rip-bullet-points",
+      "addedAt": 1768290518000
     },
     {
       "title": "Rosé Pine Theme",
@@ -3655,6 +5459,16 @@
       "theme": true,
       "id": "logseq-rose-pine-theme",
       "addedAt": 1711680528000
+    },
+    {
+      "title": "logseq-rss-list",
+      "description": "A modern Logseq plugin to fetch and display RSS feed entries as linked lists.",
+      "author": "drohhyn",
+      "repo": "drohhyn/logseq-rss-list",
+      "icon": "logseq-rss-list.svg",
+      "effect": true,
+      "id": "logseq-rss-list",
+      "addedAt": 1764178415000
     },
     {
       "title": "RSS Reader",
@@ -3700,6 +5514,18 @@
       "theme": false,
       "id": "logseq-save-scrollbar-position",
       "addedAt": 1688112435000
+    },
+    {
+      "title": "Scheduler",
+      "description": "Cron-based scheduler for creating tagged pages in Logseq DB graphs on a recurring basis",
+      "author": "Danzu",
+      "repo": "hdansou/Logseq-scheduler",
+      "icon": "./icon.svg",
+      "theme": false,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-scheduler",
+      "addedAt": 1777759382000
     },
     {
       "title": "Logseq Schrodinger",
@@ -3757,6 +5583,17 @@
       "addedAt": 1700828837000
     },
     {
+      "title": "Logseq Shell",
+      "description": "Dockable terminal panel for Logseq (requires launching a local daemon service)",
+      "author": "Kun Ran",
+      "repo": "rankun203/logseq-shell",
+      "icon": "icon.svg",
+      "supportsDB": false,
+      "theme": false,
+      "id": "logseq-shell",
+      "addedAt": 1772537801000
+    },
+    {
       "title": "Show GitHub Star",
       "description": "A simple logseq plugin that will display the star number for GitHub repo links",
       "author": "studyduck",
@@ -3766,6 +5603,16 @@
       "theme": false,
       "id": "logseq-show-github-star",
       "addedAt": 1692439110000
+    },
+    {
+      "title": "Sidebar Calendar",
+      "description": "Sidebar calendar plugin for logseq.",
+      "author": "kiwanoy",
+      "repo": "kiwanoy/logseq-sidebar-calendar-plugin",
+      "icon": "icon.png",
+      "supportsDB": true,
+      "id": "logseq-sidebar-calendar-plugin",
+      "addedAt": 1782993342000
     },
     {
       "title": "Sidebar Preset",
@@ -3780,6 +5627,56 @@
       "addedAt": 1660277679000
     },
     {
+      "title": "Sidebar Tabs for Logseq DB",
+      "description": "Turn Logseq DB's right-sidebar panels into tabs with leaf labels and persistent compact pins.",
+      "author": "Shawn Salat",
+      "repo": "ThinkSalat/logseq-sidebar-tabs-db",
+      "icon": "./icon.svg",
+      "theme": false,
+      "web": false,
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-sidebar-tabs-db",
+      "addedAt": 1785095743000
+    },
+    {
+      "title": "Sidebar Window",
+      "description": "Shows Logseq's right sidebar in a second window, for a second screen. DB graphs only.",
+      "author": "demithras",
+      "repo": "demithras/logseq-sidebar-window",
+      "icon": "./icon.svg",
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-sidebar-window",
+      "addedAt": 1795073914000
+    },
+    {
+      "title": "Simple Excalidraw DB",
+      "description": "Render and edit Excalidraw data stored directly on Logseq DB blocks.",
+      "author": "vivanotica",
+      "repo": "vivanotica/logseq-simple-excalidraw-db",
+      "icon": "logo.png",
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-simple-excalidraw-db",
+      "addedAt": 1786300880000
+    },
+    {
+      "title": "Simple Things",
+      "description": "A focused task manager for Logseq DB graphs: inbox, folders, projects, actions, contexts, filters and review.",
+      "author": "mindbeta",
+      "repo": "mindbeta/logseq-plugin-simple-things",
+      "icon": "icon.svg",
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "web": false,
+      "id": "logseq-simple-things",
+      "addedAt": 1795164798000
+    },
+    {
       "title": "SimpRead",
       "description": "The official Logseq plugin of SimpRead",
       "author": "OverflowCat",
@@ -3791,6 +5688,16 @@
       ],
       "id": "logseq-simpread",
       "addedAt": 1658043625000
+    },
+    {
+      "title": "Slatewave",
+      "description": "A dark Slatewave theme for Logseq — slate foundation with a teal signature, sharing its palette with the Slatewave VSCode, Obsidian, and oh-my-posh themes.",
+      "author": "Kevin Langley Jr",
+      "repo": "kevinlangleyjr/logseq-slatewave",
+      "icon": "icon.png",
+      "theme": true,
+      "id": "logseq-slatewave",
+      "addedAt": 1777167513000
     },
     {
       "title": "Slavsko Theme",
@@ -3818,9 +5725,10 @@
       "title": "logseq-sliders-plugin",
       "name": "logseq-sliders-plugin",
       "description": "Simple plugin to insert a slider into your notes to use as a visualisation tool!",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-sliders-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-sliders-plugin",
       "icon": "./icon.svg",
+      "supportsDB": true,
       "effect": true,
       "id": "logseq-sliders-plugin",
       "addedAt": 1646970193000
@@ -3834,8 +5742,21 @@
       "sponsors": [
         "https://www.buymeacoffee.com/sawhney17"
       ],
+      "supportsDB": false,
       "id": "logseq-smartblocks",
       "addedAt": 1643142588000
+    },
+    {
+      "title": "Logseq Snippets",
+      "description": "A powerful text expansion plugin with dynamic variables, multi-line support, and smart features. Transform short triggers into longer text with {date}, {time}, {clipboard} variables, import/export, and customizable behavior.",
+      "author": "Martin Möller",
+      "repo": "martinmoeller/logseq-snippets",
+      "icon": "icon.svg",
+      "theme": false,
+      "effect": true,
+      "supportsDB": false,
+      "id": "logseq-snippets",
+      "addedAt": 1771169581000
     },
     {
       "title": "Sort blocks",
@@ -3932,11 +5853,43 @@
       "title": "logseq-swapblocks-plugin",
       "name": "logseq-swapblocks-plugin",
       "description": "Simple plugin to swap a reference block with its original block and preserve it's other references.",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-swapblocks-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-swapblocks-plugin",
       "icon": "./icon.svg",
+      "supportsDB": true,
       "id": "logseq-swapblocks-plugin",
       "addedAt": 1642056804000
+    },
+    {
+      "title": "Syncthing Conflicts Helper",
+      "description": "A Logseq plugin to help resolving Syncthing conflicts.",
+      "author": "Rémi Aubel",
+      "repo": "raubel/logseq-syncthing-conflicts-helper",
+      "icon": "icon.png",
+      "id": "logseq-syncthing-conflicts-helper",
+      "addedAt": 1765631826000
+    },
+    {
+      "title": "Table Formulas",
+      "description": "Spreadsheet formulas in markdown tables: type =SUM(A1:A3) in a cell and the result shows up next to it. ~400 functions, source text is never modified.",
+      "author": "Aleksandr Dmitriuk",
+      "repo": "eqeka/logseq-table-formulas",
+      "icon": "icon.svg",
+      "effect": true,
+      "id": "logseq-table-formulas",
+      "addedAt": 1783279458000
+    },
+    {
+      "id": "logseq-table-view",
+      "author": "zhaobenx",
+      "title": "Logseq Table View",
+      "description": "Logseq插件，用于以表格形式查看和编辑页面属性| Logseq plugin, used to view and edit page properties in a table form",
+      "repo": "zhaobenx/logseq-table-view",
+      "icon": "icon.svg",
+      "sponsors": [],
+      "supportsDB": false,
+      "effect": true,
+      "addedAt": 1768143094000
     },
     {
       "title": "Tabler picker",
@@ -3955,8 +5908,9 @@
       "title": "logseq-tablerender-plugin",
       "name": "logseq-tablerender-plugin",
       "description": "Render tables with basic math functions using data from your blocks",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-tablerender-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-tablerender-plugin",
+      "supportsDB": true,
       "icon": "./icon.svg",
       "id": "logseq-tablerender-plugin",
       "addedAt": 1640357390000
@@ -3967,9 +5921,34 @@
       "author": "pengx17",
       "repo": "pengx17/logseq-plugin-tabs",
       "icon": "./icon.png",
+      "supportsDB": true,
       "effect": true,
       "id": "logseq-tabs",
       "addedAt": 1631020312000
+    },
+    {
+      "title": "Tabs Scrollable",
+      "description": "Open pages or blocks in tabs like working in the browser, with wheel scrolling for overflowing tabs.",
+      "author": "albilu",
+      "repo": "albilu/logseq-plugin-tabs",
+      "icon": "./icon.png",
+      "supportsDB": true,
+      "effect": true,
+      "id": "logseq-tabs-scrollable",
+      "addedAt": 1779743616000
+    },
+    {
+      "title": "logseq-tabsdb-plugin",
+      "name": "logseq-tabsdb-plugin",
+      "description": "Browser-style tabs for Logseq DB. Keep multiple pages and blocks open at once, switch between them instantly, and stop losing your place.",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-tabsdb-plugin",
+      "icon": "./icon.svg",
+      "supportsDb": true,
+      "supportsDbOnly": true,
+      "effect": true,
+      "id": "logseq-tabsdb-plugin",
+      "addedAt": 1777212984000
     },
     {
       "title": "Tags",
@@ -3977,6 +5956,7 @@
       "author": "Gidong Kwon",
       "repo": "gidongkwon/logseq-plugin-tags",
       "icon": "./tags-plugin-icon.png",
+      "supportsDB": true,
       "id": "logseq-tags",
       "addedAt": 1641129133000
     },
@@ -4012,6 +5992,33 @@
       "addedAt": 1642406539000
     },
     {
+      "title": "Task Transition Properties",
+      "description": "Automatically adds properties (started, completed, etc.) to tasks when their status changes. Fully configurable via plugin settings.",
+      "author": "Otakar Dokoupil",
+      "repo": "xdoko01/logseq-task-transition-plugin",
+      "icon": "icon.png",
+      "theme": false,
+      "effect": false,
+      "sponsors": [],
+      "id": "logseq-task-transition-plugin",
+      "addedAt": 1792742717000
+    },
+    {
+      "title": "Template Buttons",
+      "description": "Sidebar and page-bar buttons to create pages from Logseq templates, including child pages with backlinks.",
+      "author": "Marat Zimnurov",
+      "repo": "the-homeless-god/logseq-template-buttons",
+      "icon": "icon.png",
+      "theme": false,
+      "sponsors": [],
+      "web": false,
+      "effect": true,
+      "supportsDB": false,
+      "supportsDBOnly": false,
+      "id": "logseq-template-buttons",
+      "addedAt": 1780241807110
+    },
+    {
       "title": "Tenset Security",
       "description": "Beautiful theme made for smart contract auditors",
       "author": "Tenset",
@@ -4020,6 +6027,16 @@
       "theme": true,
       "id": "logseq-tenset-theme",
       "addedAt": 1691066740000
+    },
+    {
+      "title": "Tepsi",
+      "description": "Windows only. Hide Logseq to the system tray: hide button, global show/hide and quick-note hotkeys, settings. Needs the companion logseq-tepsi.exe tray tool from the GitHub release (talks only to 127.0.0.1, no internet access).",
+      "author": "Ercaner1988",
+      "repo": "Ercaner1988/logseq-tepsi",
+      "icon": "icon.svg",
+      "supportsDB": true,
+      "id": "logseq-tepsi",
+      "addedAt": 1793096460000
     },
     {
       "title": "Logseq Terminal",
@@ -4032,6 +6049,22 @@
       ],
       "id": "logseq-terminal",
       "addedAt": 1718025165000
+    },
+    {
+      "title": "Text Toolkit",
+      "description": "A toolkit for text formatting and manipulation in Logseq",
+      "author": "duiliuliu",
+      "repo": "duiliuliu/logseq-text-toolkit",
+      "icon": "./icon.png",
+      "sponsors": [
+        "https://duiliuliu.github.io/sponsor-page/",
+        "https://www.paypal.me/duiliuliu"
+      ],
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-text-toolkit",
+      "addedAt": 1777595164000
     },
     {
       "title": "Textbook theme",
@@ -4066,6 +6099,17 @@
       "theme": true,
       "id": "logseq-theme-classic-dark-theme-pack",
       "addedAt": 1690463571000
+    },
+    {
+      "title": "Copland OS",
+      "description": "A dark theme after Serial Experiments Lain: deep navy, wired blue, cyan links, violet tags.",
+      "author": "Yuxi Liu",
+      "repo": "yuxi-liu-wired/logseq-theme-copland-os",
+      "icon": "",
+      "theme": true,
+      "supportsDB": true,
+      "id": "logseq-theme-copland-os",
+      "addedAt": 1792343764000
     },
     {
       "title": "Theorem Formatter",
@@ -4133,6 +6177,37 @@
       "addedAt": 1734279872000
     },
     {
+      "title": "Logseq Timebox Calendar",
+      "description": "A calendar sidebar plugin for Logseq that lets you visualize and manage your scheduled tasks in a timebox-style calendar view.",
+      "author": "yusuf",
+      "repo": "yusuf8834/logseq-timebox",
+      "icon": "./list-details.png",
+      "supportsDB": true,
+      "id": "logseq-timebox",
+      "addedAt": 1767928505000
+    },
+    {
+      "title": "TimePicker",
+      "description": "A simple time picker plugin for LogSeq that allows you to quickly insert time values into your blocks. Features dropdown selects for hour and minute in 24-hour format, with keyboard shortcuts and theme support.",
+      "author": "sitex",
+      "repo": "sitex/TimePicker",
+      "icon": "./icon.png",
+      "id": "logseq-timepicker",
+      "addedAt": 1763025788000
+    },
+    {
+      "title": "Block Created Time",
+      "description": "Show compact creation timestamps beside blocks in Logseq DB graphs.",
+      "author": "vivanotica",
+      "repo": "vivanotica/logseq-timestamp",
+      "icon": "./icon.svg",
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-timestamp",
+      "addedAt": 1784474217000
+    },
+    {
       "title": "Timestamp Converter",
       "description": "Convert unix timestamps to human readable format.",
       "author": "uddhavdave",
@@ -4173,6 +6248,8 @@
       "repo": "benjypng/logseq-toc-plugin",
       "icon": "./icon.svg",
       "effect": "true",
+      "supportsDB": true,
+      "supportsDBOnly": true,
       "id": "logseq-toc-plugin",
       "addedAt": 1639677393000
     },
@@ -4182,8 +6259,18 @@
       "author": "benjypng",
       "repo": "benjypng/logseq-todayevents-plugin",
       "icon": "./icon.svg",
+      "supportsDB": true,
       "id": "logseq-todayevents-plugin",
       "addedAt": 1721441481000
+    },
+    {
+      "title": "Delayed TODO",
+      "description": "Adds a start date to a block. The block stays without a task marker until that date, then is automatically converted into an active TODO.",
+      "author": "N.adar",
+      "repo": "NadarFelix/logseq-tododelayed-plugin",
+      "icon": "icon.png",
+      "id": "logseq-todo-delayed",
+      "addedAt": 1792253171000
     },
     {
       "title": "TODO Exploder",
@@ -4204,6 +6291,7 @@
       "author": "pengx17",
       "icon": "./logo.png",
       "repo": "pengx17/logseq-plugin-todo-master",
+      "supportsDB": false,
       "id": "logseq-todo-master",
       "addedAt": 1631021584000
     },
@@ -4217,17 +6305,43 @@
       "sponsors": [
         "https://www.buymeacoffee.com/yuexunjiang"
       ],
+      "supportsDB": false,
       "id": "logseq-todo-plugin",
       "addedAt": 1650957186000
     },
     {
+      "title": "Todoist Backup",
+      "description": "Logseq plugin that keeps a read-only backup of all Todoist tasks inside a dedicated page of your graph",
+      "author": "avelino",
+      "repo": "avelino/logseq-todoist-backup",
+      "icon": "icon.png",
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "effect": true,
+      "id": "logseq-todoist-backup",
+      "addedAt": 1759398382000
+    },
+    {
       "title": "logseq-todoist-plugin",
-      "description": "Easily pull active tasks from Todoist and quickly push tasks to Todoist!",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-todoist-plugin",
-      "icon": "./icon.png",
+      "description": "Sync, send and receive tasks to/from Todoist.",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-todoist-plugin",
+      "supportsDB": true,
+      "icon": "./icon.svg",
+      "effect": true,
       "id": "logseq-todoist-plugin",
       "addedAt": 1635672218000
+    },
+    {
+      "title": "Tokyo Night",
+      "description": "🌃 A clean dark theme for Logseq based on the Tokyo Night palette. Includes Night, Storm, Moon, Day, and OLED flavors.",
+      "author": "CuSO4Deposit",
+      "repo": "CuSO4Deposit/tokyonight-logseq",
+      "icon": "icon.png",
+      "theme": true,
+      "supportsDB": true,
+      "id": "logseq-tokyonight",
+      "addedAt": 1790756454000
     },
     {
       "title": "Logseq Toolbox",
@@ -4242,8 +6356,9 @@
       "title": "logseq-trackhabits2-plugin",
       "name": "logseq-trackhabits2-plugin",
       "description": "Easily track your habits by just tagging your TODO list with #habit-tracker !",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-trackhabits2-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-trackhabits2-plugin",
+      "supportsDB": true,
       "icon": "./icon.svg",
       "id": "logseq-trackhabits2-plugin",
       "addedAt": 1641544884000
@@ -4260,6 +6375,18 @@
       ],
       "id": "logseq-transcriber",
       "addedAt": 1747743011000
+    },
+    {
+      "title": "Logseq Transparent",
+      "description": "A calm, translucent glass theme designed for Logseq DB with coordinated light and dark variants.",
+      "author": "viva",
+      "repo": "vivanotica/logseq-transparent",
+      "icon": "icon.svg",
+      "theme": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-transparent",
+      "addedAt": 1784548931000
     },
     {
       "title": "logseq-trello-plugin",
@@ -4288,9 +6415,10 @@
       "title": "logseq-tweet-plugin",
       "name": "logseq-tweet-plugin",
       "description": "Easily tweet from within Logseq in a quick and easy manner!",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-tweet-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-tweet-plugin",
       "icon": "./icon.svg",
+      "supportsDB": true,
       "effect": true,
       "id": "logseq-tweet-plugin",
       "addedAt": 1643178114000
@@ -4319,12 +6447,25 @@
       "addedAt": 1694032117000
     },
     {
+      "title": "Typst Formula",
+      "description": "Render Logseq blocks tagged with #Typst as centered Typst math formulas.",
+      "author": "ThreeIce",
+      "repo": "ThreeIce/logseq-typst-formula",
+      "icon": "icon.svg",
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-typst-formula",
+      "addedAt": 1778772384000
+    },
+    {
       "title": "Readwise plugin (unofficial)",
       "description": "Unofficial Readwise plugin to pull in all your highlights from Readwise and track new ones!",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-readwise-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-readwise-plugin",
       "icon": "./icon.png",
-      "effect": true,
+      "supportsDb": true,
+      "supportsDbOnly": true,
       "id": "logseq-unofficial-readwise-plugin",
       "addedAt": 1638939906000
     },
@@ -4410,8 +6551,53 @@
       ],
       "web": true,
       "effect": true,
+      "supportsDB": true,
       "id": "logseq-vim-shortcuts",
       "addedAt": 1640577548000
+    },
+    {
+      "title": "logseq-vimeditor-plugin",
+      "name": "logseq-vimeditor-plugin",
+      "description": "Use a Vim editor to type longform blocks, and easily create tables.",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-vimeditor-plugin",
+      "icon": "./icon.svg",
+      "supportsDb": true,
+      "id": "logseq-vimeditor-plugin",
+      "addedAt": 1774705846000
+    },
+    {
+      "title": "Virtual Directory Tree",
+      "description": "File-explorer-style tree view for namespaced pages with drag & drop, sorting, and context menu.",
+      "repo": "KazunagaIida/Logseq-Virtual-Directory-Tree-Plugin",
+      "author": "kiida",
+      "icon": "logo.svg",
+      "theme": false,
+      "effect": false,
+      "sponsors": [
+        "https://www.buymeacoffee.com/kiida"
+      ],
+      "id": "logseq-virtual-directory-tree",
+      "addedAt": 1774877833000
+    },
+    {
+      "title": "Voice Journal",
+      "description": "语音录入 + AI 润色的学习日记插件。录音 → 转写 → 润色 → 复核 → 写入 Journal → Git 推送。",
+      "repo": "nb-diok-in-sky/logseq-voice-journal",
+      "author": "nb-diok-in-sky",
+      "icon": "logo.svg",
+      "id": "logseq-voice-journal",
+      "addedAt": 1780472567772
+    },
+    {
+      "title": "Voice Memo",
+      "description": "Record a voice memo from your microphone and inject it into Logseq as a playable MP3 or WAV asset.",
+      "author": "nnigmat",
+      "repo": "Nnigmat/logseq-plugin-voice-memo",
+      "icon": "icon.svg",
+      "effect": true,
+      "id": "logseq-voice-memo",
+      "addedAt": 1784322957000
     },
     {
       "title": "WakaTime",
@@ -4479,6 +6665,19 @@
       "addedAt": 1697224114000
     },
     {
+      "title": "Whiteboard RefDock",
+      "description": "Review saved linked and unlinked reference snapshots in a dedicated dock while working on a Logseq whiteboard.",
+      "author": "FelixHuoEZ",
+      "repo": "FelixHuoEZ/logseq-whiteboard-refdock",
+      "icon": "icon.png",
+      "effect": true,
+      "web": false,
+      "supportsDB": false,
+      "supportsDBOnly": false,
+      "id": "logseq-whiteboard-refdock",
+      "addedAt": 1774972255000
+    },
+    {
       "title": "Wide Eyed",
       "description": "Toggles the visibility of completed/canceled to-dos.",
       "author": "Mario T. Lanza",
@@ -4513,9 +6712,10 @@
       "title": "logseq-wordcount-plugin",
       "name": "logseq-wordcount-plugin",
       "description": "Simple word counter that calculates the number of words across all nested blocks!",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-wordcount-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-wordcount-plugin",
       "icon": "./icon.png",
+      "supportsDB": true,
       "id": "logseq-wordcount-plugin",
       "addedAt": 1637780918000
     },
@@ -4528,6 +6728,23 @@
       "effect": true,
       "id": "logseq-wordpress-export",
       "addedAt": 1667069699000
+    },
+    {
+      "title": "Worktime Table",
+      "description": "Enter worktime rows and create a Markdown table. Export as CSV.",
+      "author": "wiegi",
+      "repo": "wiegi/logseq-worktime-table",
+      "icon": "./icon.svg",
+      "theme": false,
+      "sponsors": [
+        "https://www.buymeacoffee.com/wiegi"
+      ],
+      "web": false,
+      "effect": false,
+      "supportsDB": true,
+      "supportsDBOnly": false,
+      "id": "logseq-worktime-table",
+      "addedAt": 1773565548000
     },
     {
       "title": "Woz theme",
@@ -4553,8 +6770,9 @@
       "title": "logseq-writegood-plugin",
       "name": "logseq-writegood-plugin",
       "description": "This simple plugin leverages on btford's write-good plugin to offer English prose suggestions to your writing. All suggestions are provided locally and no data is sent to any external servers.",
-      "author": "hkgnp",
-      "repo": "hkgnp/logseq-writegood-plugin",
+      "author": "benjypng",
+      "repo": "benjypng/logseq-writegood-plugin",
+      "supportsDB": true,
       "icon": "./icon.svg",
       "id": "logseq-writegood-plugin",
       "addedAt": 1650554953000
@@ -4570,13 +6788,65 @@
       "addedAt": 1683625582000
     },
     {
+      "title": "Wypst math typesetting",
+      "description": "Typst math typesetting for Logseq.",
+      "author": "luh-05",
+      "repo": "luh-05/logseq-wypst",
+      "sponsors": [
+        "https://0xpapercut.github.io/funding"
+      ],
+      "web": false,
+      "effect": true,
+      "id": "logseq-wypst",
+      "addedAt": 1761315580000
+    },
+    {
+      "title": "YouTube Summary",
+      "description": "AI-powered YouTube video summaries for Logseq. Supports 7 providers: OpenAI, Anthropic, DeepSeek, Gemini, Grok, Qwen & Moonshot. Multilingual interface (EN/ES). Extract transcripts and generate structured summaries.",
+      "author": "Rodrigo Contreras",
+      "repo": "rcontrerasv/logseq-youtube-summary",
+      "icon": "./icon.png",
+      "theme": false,
+      "effect": true,
+      "sponsors": [
+        "https://ko-fi.com/rodandresv"
+      ],
+      "id": "logseq-youtube-summary",
+      "addedAt": 1767066326000
+    },
+    {
+      "title": "YouTube Playlist Card",
+      "description": "Compact YouTube playlist cards with tracklist and one-click note blocks.",
+      "author": "asubedi",
+      "repo": "ashishsubedi/logseq-playlist-plugin",
+      "icon": "./icon.jpg",
+      "theme": false,
+      "effect": false,
+      "supportsDB": true,
+      "id": "logseq-yt-playlist-card",
+      "addedAt": 1791327043000
+    },
+    {
+      "title": "Zotero Local Clean",
+      "description": "Import references, subject tags, notes and annotations from a local Zotero library with a compact page template.",
+      "author": "hzphzp (fork of benjypng)",
+      "repo": "hzphzp/logseq-zoterolocal-plugin",
+      "icon": "icon.svg",
+      "effect": false,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-zotero-local-clean",
+      "addedAt": 1794279897000
+    },
+    {
       "title": "logseq-zoterolocal-plugin",
       "name": "logseq-zoterolocal-plugin",
       "description": "Connect to Zotero locally using Zotero Beta 7 (and above), import and keep track of your Zotero library.",
       "author": "benjypng",
       "repo": "benjypng/logseq-zoterolocal-plugin",
       "icon": "./icon.svg",
-      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
       "id": "logseq-zoterolocal-plugin",
       "addedAt": 1723222792000
     },
@@ -4646,6 +6916,7 @@
       "sponsors": [
         "https://ko-fi.com/cannibaloxxx"
       ],
+      "supportsDB": false,
       "id": "logtools",
       "addedAt": 1647486409000
     },
@@ -4659,6 +6930,35 @@
       "addedAt": 1656151446000
     },
     {
+      "title": "Migrate",
+      "description": "Auto-migrate unfinished TODO/DOING/LATER/NOW blocks from past journals into today's journal. Preserves hierarchy — parent context blocks (e.g. project headers) come along and shared ancestors are deduped. Copy-then-verify-then-delete (no cross-page moves). Tag-based filters. Console diagnostics.",
+      "author": "nnavnita",
+      "repo": "nnavnita/migrate",
+      "icon": "./icon.png",
+      "id": "migrate",
+      "addedAt": 1779323040000
+    },
+    {
+      "title": "Mixer",
+      "description": "A highly capable, RAG-powered AI assistant plugin for Logseq that understands the structure of your notes, retrieves the most relevant context, and can even edit your blocks directly from the chat",
+      "author": "indraginanjar",
+      "repo": "indraginanjar/logseq-mixer",
+      "icon": "./icon.png",
+      "effect": true,
+      "id": "mixer",
+      "addedAt": 1782217282000
+    },
+    {
+      "title": "Multi PDF Viewer",
+      "description": "View multiple PDFs side-by-side directly inside Logseq",
+      "author": "lenn07",
+      "repo": "lenn07/multi-pdf-viewer-logseq",
+      "icon": "icon.png",
+      "effect": true,
+      "id": "multi-pdf-viewer",
+      "addedAt": 1777014826000
+    },
+    {
       "title": "Nord theme",
       "description": "An arctic, north-bluish color palette 🧊",
       "author": "Bad3r",
@@ -4667,6 +6967,17 @@
       "theme": true,
       "id": "nord-theme",
       "addedAt": 1684603895000
+    },
+    {
+      "title": "Notification History",
+      "description": "Keeps every pop-up message Logseq and its plugins show, so you can read one after it disappears. Filter, errors only, copy.",
+      "author": "prometheus-maker",
+      "repo": "prometheus-maker/logseq-notification-history",
+      "icon": "icon.png",
+      "effect": true,
+      "supportsDB": true,
+      "id": "notification-history",
+      "addedAt": 1794060809000
     },
     {
       "title": "ollama-logseq",
@@ -4680,6 +6991,78 @@
       "addedAt": 1699224300000
     },
     {
+      "title": "Outline Canvas",
+      "description": "Renders hierarchical block trees as 8 interactive Canvas2D diagrams: Tree Chart, Tree Table, Roadmap (alternating), Roadmap (linear), Mind Map, Right Tree, Fishbone, and Treemap.",
+      "author": "Danzu",
+      "repo": "hdansou/logseq-outline-canvas",
+      "icon": "icon.png",
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "outline-canvas",
+      "addedAt": 1777724664000
+    },
+    {
+      "title": "Plant Doctor Care Notes",
+      "description": "Insert local plant care checklists and daily houseplant tips into your notes.",
+      "author": "Moruk LLC",
+      "repo": "zzheer/plant-doctor-logseq",
+      "icon": "icon.png",
+      "theme": false,
+      "effect": false,
+      "web": false,
+      "supportsDB": false,
+      "supportsDBOnly": false,
+      "id": "plant-doctor-care-notes",
+      "addedAt": 1794659600000
+    },
+    {
+      "title": "Pretty Logseq",
+      "description": "Enhance your graph with beautiful popovers, refined typography, styled properties, streamlined sidebar, and polished tables — all theme-aware and configurable.",
+      "author": "dmeents",
+      "repo": "allido-io/pretty-logseq",
+      "icon": "pretty-logseq-logo.png",
+      "sponsors": [
+        "https://www.patreon.com/cw/DavidMeents"
+      ],
+      "theme": false,
+      "effect": true,
+      "supportsDB": true,
+      "id": "pretty-logseq",
+      "addedAt": 1770591989000
+    },
+    {
+      "title": "Publora",
+      "description": "Send the current block or page to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram. Schedule for a time you pick, or save a draft.",
+      "author": "Publora",
+      "repo": "publora/logseq-publora",
+      "icon": "icon.png",
+      "theme": false,
+      "id": "publora",
+      "addedAt": 1786454206000
+    },
+    {
+      "title": "Reading List",
+      "description": "Add books to Logseq as fully-populated pages (cover, author, ISBN, summary, tags) via Open Library or Google Books — with an optional visual reading list.",
+      "author": "CR0CKER",
+      "repo": "CR0CKER/logseq-reading-list",
+      "icon": "icon.png",
+      "effect": true,
+      "id": "reading-list",
+      "addedAt": 1779486456000
+    },
+    {
+      "title": "Resurface",
+      "description": "Passive re-exposure to your past. Injects a section above Linked References on every journal page showing one bullet block per rung of a time-decay ladder (1d, 3d, 1w, 2w, 1mo, 2mo, 6mo, 1y, 2y, 5y, 10y).",
+      "author": "kendreaditya",
+      "repo": "kendreaditya/resurface",
+      "icon": "icon.svg",
+      "theme": false,
+      "effect": true,
+      "id": "resurface",
+      "addedAt": 1776462394000
+    },
+    {
       "title": "SamePage",
       "description": "Official LogSeq client into the intra tool-for-thought protocol.",
       "author": "SamePage",
@@ -4691,6 +7074,24 @@
       "addedAt": 1668554654000
     },
     {
+      "title": "Sequoia",
+      "description": "Black, elegant Sequoia theme family for Logseq (Moonlight, Monochrome, Retro).",
+      "author": "Micheal Andreuzza",
+      "repo": "Sequoia-Theme/logseq",
+      "theme": true,
+      "id": "sequoia",
+      "addedAt": 1779718097000
+    },
+    {
+      "title": "Serendipity",
+      "description": "Elegant, minimal Serendipity theme family for Logseq (Midnight, Morning, Sunset).",
+      "author": "Micheal Andreuzza",
+      "repo": "Serendipity-Theme/logseq",
+      "theme": true,
+      "id": "serendipity",
+      "addedAt": 1779718097000
+    },
+    {
       "title": "Slipbox",
       "description": "Write notes on mobile, save them to Logseq later. Requires Tailscale.",
       "author": "phildenhoff",
@@ -4698,6 +7099,48 @@
       "icon": "./slipbox.png",
       "id": "slipbox",
       "addedAt": 1702757863000
+    },
+    {
+      "title": "SVG Diagram",
+      "description": "Create and insert SVG diagrams, charts, and plots in your notes.",
+      "author": "Tony Zedginidze",
+      "repo": "tonyzedginidze/svgdiagram-logseq",
+      "supportsDB": false,
+      "id": "svgdiagram",
+      "addedAt": 1793862714000
+    },
+    {
+      "title": "Sync KOReader Highlights",
+      "description": "Sync KOReader sidecar highlights into Logseq, one page per book. Highlights link to the journal day they were made, so they appear in linked references automatically.",
+      "author": "CR0CKER",
+      "repo": "CR0CKER/sync-koreader-highlights",
+      "icon": "icon.png",
+      "effect": true,
+      "id": "sync-koreader-highlights",
+      "addedAt": 1779312894000
+    },
+    {
+      "title": "Syncthing Monitor",
+      "description": "Monitor your Logseq graph for Syncthing sync conflicts and resolve them from a single report page with per-file git-style diffs. Detects *.sync-conflict-* files, shows what changed on each side, and lets you mark conflicts resolved with one click. Works on journal, namespaced, and plain pages.",
+      "author": "CR0CKER",
+      "repo": "CR0CKER/syncthing-monitor",
+      "icon": "./icon.png",
+      "effect": false,
+      "supportsDB": false,
+      "id": "syncthing-monitor",
+      "addedAt": 1782751733000
+    },
+    {
+      "title": "Task Dashboard",
+      "description": "Logseq plugin for managing project task outlines, automated timestamped audit logs per project, live summary table, and mindmap visualization.",
+      "author": "bdbotond",
+      "repo": "bdbotond/logseq_dashboard",
+      "icon": "./icon.png",
+      "sponsors": [
+        "https://buymeacoffee.com/bdbotond"
+      ],
+      "id": "task_dashboard",
+      "addedAt": 1790846070000
     },
     {
       "title": "Template Gallery",
@@ -4743,6 +7186,53 @@
       "icon": "icon.png",
       "id": "unfinished-business",
       "addedAt": 1649196269000
+    },
+    {
+      "title": "Vimblocks",
+      "description": "Vim-style modal editing for Logseq DB graphs.",
+      "author": "Taylor Finklea",
+      "repo": "TaylorFinklea/vimblocks",
+      "icon": "icon.png",
+      "theme": false,
+      "web": false,
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "vimblocks",
+      "addedAt": 1785810289000
+    },
+    {
+      "title": "Voicenotes Sync",
+      "description": "Sync Voicenotes into managed Logseq monthly pages with stable block IDs, subnotes, and guarded incremental sync.",
+      "author": "FelixHuoEZ",
+      "repo": "FelixHuoEZ/voicenotes-export",
+      "icon": "icon.png",
+      "theme": false,
+      "web": false,
+      "effect": false,
+      "supportsDB": false,
+      "id": "voicenotes-export",
+      "addedAt": 1778428860000
+    },
+    {
+      "title": "XThread",
+      "description": "Write X/Twitter threads in Logseq — 1 block = 1 tweet, faithful X character counter, visual highlight of overflow past 280.",
+      "author": "lunaticoin",
+      "repo": "lunaticoin/xthread",
+      "icon": "icon.png",
+      "effect": true,
+      "id": "xthread",
+      "addedAt": 1779694694000
+    },
+    {
+      "title": "Xypora Print",
+      "description": "A print-friendly, academic, paper-like theme for Logseq, inspired by Typora.",
+      "author": "Xyvir",
+      "repo": "Xyvir/Xypora-Print",
+      "icon": "icon.png",
+      "theme": true,
+      "id": "xypora-print-theme",
+      "addedAt": 1760749797000
     }
   ]
 }
